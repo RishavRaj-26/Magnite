@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://di8auygtjxx3d"
+path="res://.godot/imported/Shamisen Samurai Rock_Loop.mp3-3e9a07fcf1c36f3d1e64b63725a3cb44.mp3str"
+
+[deps]
+
+source_file="res://asserts/Japanese Music Pack/Shamisen Samurai Rock_Loop.mp3"
+dest_files=["res://.godot/imported/Shamisen Samurai Rock_Loop.mp3-3e9a07fcf1c36f3d1e64b63725a3cb44.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

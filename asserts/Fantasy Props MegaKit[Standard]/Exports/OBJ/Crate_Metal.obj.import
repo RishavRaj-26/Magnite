@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d11kxfx5sl4mq"
+path="res://.godot/imported/Crate_Metal.obj-6b0c103c3b36de107a2272ba71ce12ef.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Crate_Metal.obj-6b0c103c3b36de107a2272ba71ce12ef.mesh"]
+
+source_file="res://asserts/Fantasy Props MegaKit[Standard]/Exports/OBJ/Crate_Metal.obj"
+dest_files=["res://.godot/imported/Crate_Metal.obj-6b0c103c3b36de107a2272ba71ce12ef.mesh", "res://.godot/imported/Crate_Metal.obj-6b0c103c3b36de107a2272ba71ce12ef.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
