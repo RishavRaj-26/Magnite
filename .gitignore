@@ -1,3 +1,25 @@
 # Godot 4+ specific ignores
 .godot/
-/android/
+
+# Godot 3 specific ignores (safe to keep)
+.import/
+
+# Godot-specific ignores
+export.cfg
+export_credentials.cfg
+
+# Imported translations (auto-generated from CSV files)
+*.translation
+
+# Mono / C#-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Uncomment if you put exported games inside the project folder
+# build/
+# exports/
+
+# OS junk files
+.DS_Store
+Thumbs.db
