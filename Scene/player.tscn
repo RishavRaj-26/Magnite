@@ -1,19 +1,20 @@
 [gd_scene format=3 uid="uid://bytgqy4w6rvmx"]
 
-[ext_resource type="Script" uid="uid://dnbkitt626klg" path="res://character_body_2d.gd" id="1_y8w33"]
-[ext_resource type="Texture2D" uid="uid://djvmcr0nyfm0j" path="res://icon.svg" id="2_xa75v"]
+[ext_resource type="Script" uid="uid://dnbkitt626klg" path="res://Scripts/character_body_2d.gd" id="1_y8w33"]
+[ext_resource type="Texture2D" uid="uid://dgjabo75i1u4r" path="res://Scene/3d-soccer-ball-free-png.webp" id="2_y8w33"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_h8aii"]
-size = Vector2(126.5, 122)
+[sub_resource type="CircleShape2D" id="CircleShape2D_4jekx"]
+radius = 61.565006
 
 [node name="Player" type="CharacterBody2D" unique_id=1702155292]
 script = ExtResource("1_y8w33")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=180190874]
-position = Vector2(0.5, -1)
-shape = SubResource("RectangleShape2D_h8aii")
+position = Vector2(990.5, -555)
+scale = Vector2(1, 1.0000001)
+shape = SubResource("CircleShape2D_4jekx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2054947005]
-texture = ExtResource("2_xa75v")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1873848271]
+position = Vector2(990, -554)
+scale = Vector2(0.40571427, 0.42285714)
+texture = ExtResource("2_y8w33")

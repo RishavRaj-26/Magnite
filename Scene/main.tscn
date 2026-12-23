@@ -1,31 +1,57 @@
 [gd_scene format=3 uid="uid://i1cs3nqhiibw"]
 
+[ext_resource type="Script" uid="uid://ce1ll0vlwmw0c" path="res://Scripts/main.gd" id="1_2wwxx"]
 [ext_resource type="PackedScene" uid="uid://bytgqy4w6rvmx" path="res://Scene/player.tscn" id="1_sblpm"]
-[ext_resource type="Texture2D" uid="uid://djvmcr0nyfm0j" path="res://icon.svg" id="2_r34rm"]
+[ext_resource type="PackedScene" uid="uid://fbtjaj5tv8yg" path="res://Scene/platform.tscn" id="4_2wwxx"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_h8aii"]
-size = Vector2(126.5, 122)
-
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_h8aii"]
-distance = -78.0
+[sub_resource type="Curve2D" id="Curve2D_h8aii"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -1154, -664, 0, 0, 0, 0, 710, -668)
+}
+point_count = 2
 
 [node name="Main" type="Node2D" unique_id=184805622]
+script = ExtResource("1_2wwxx")
 
 [node name="Player" parent="." unique_id=1702155292 instance=ExtResource("1_sblpm")]
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=611348099]
+[node name="Platform" parent="." unique_id=236039048 instance=ExtResource("4_2wwxx")]
+position = Vector2(1003.00006, -451)
+scale = Vector2(7.68, 1)
 
-[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=266015431]
-position = Vector2(385, 87)
-texture = ExtResource("2_r34rm")
+[node name="box" type="Node" parent="." unique_id=173966437]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1627515479]
-position = Vector2(387, 88)
-shape = SubResource("RectangleShape2D_h8aii")
+[node name="Platform" parent="box" unique_id=955490055 instance=ExtResource("4_2wwxx")]
+position = Vector2(-38, 662)
+scale = Vector2(39.52, 1)
 
-[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=314737084]
-position = Vector2(-383, 124)
+[node name="Platform4" parent="box" unique_id=187510484 instance=ExtResource("4_2wwxx")]
+position = Vector2(-38, -726)
+scale = Vector2(39.52, 1)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=771185590]
-position = Vector2(384, 118)
-shape = SubResource("WorldBoundaryShape2D_h8aii")
+[node name="Platform2" parent="box" unique_id=1407453295 instance=ExtResource("4_2wwxx")]
+position = Vector2(-1275, -10)
+rotation = -1.5707964
+scale = Vector2(22.000002, 1)
+
+[node name="Platform3" parent="box" unique_id=1704872286 instance=ExtResource("4_2wwxx")]
+position = Vector2(1244, -10)
+rotation = -1.5707964
+scale = Vector2(22.000002, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=484468962]
+zoom = Vector2(0.42, 0.42)
+
+[node name="Path2D" type="Path2D" parent="." unique_id=2071714124]
+curve = SubResource("Curve2D_h8aii")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1155260505]
+position = Vector2(-493.21082, -665.418)
+rotation = -0.0021459195
+progress = 660.7902
+
+[node name="Timer" type="Timer" parent="." unique_id=1406483035]
+wait_time = 0.05
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
