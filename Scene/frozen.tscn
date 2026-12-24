@@ -10,6 +10,8 @@ size = Vector2(135.5, 43.999996)
 size = Vector2(143, 52)
 
 [sub_resource type="SystemFont" id="SystemFont_68012"]
+modulate_color_glyphs = true
+subpixel_positioning = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_4ecci"]
 font = SubResource("SystemFont_68012")
@@ -31,9 +33,6 @@ position = Vector2(3.25, 3)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_qeaag")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=414251779]
-root_node = NodePath("../..")
-
 [node name="PlayerBlocker" type="StaticBody2D" parent="." unique_id=1613568530]
 collision_layer = 8
 collision_mask = 0
@@ -52,7 +51,6 @@ position = Vector2(3.5, 3)
 shape = SubResource("RectangleShape2D_h8aii")
 
 [node name="Label" type="Label" parent="." unique_id=1618313533]
-visible = false
 offset_left = -14.0
 offset_top = -74.0
 offset_right = 26.0

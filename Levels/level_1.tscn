@@ -1,317 +1,21 @@
 [gd_scene format=4 uid="uid://cjblpbvgx2yqg"]
 
 [ext_resource type="Texture2D" uid="uid://338sasfafv8k" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png" id="2_3mhv4"]
+[ext_resource type="PackedScene" uid="uid://v7hqlajqy8bc" path="res://Levels/background.tscn" id="2_34erp"]
 [ext_resource type="PackedScene" uid="uid://bv85rpsxpgnpy" path="res://Scene/player.tscn" id="2_dilhk"]
-[ext_resource type="Script" uid="uid://bnilj84omgjda" path="res://Scripts/Level1/level_1_ambiance.gd" id="3_amb"]
-[ext_resource type="Texture2D" uid="uid://dv1vkd0singl4" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/Castle.png" id="8_castle"]
-[ext_resource type="Texture2D" uid="uid://bnk2d10es44cf" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/Tower.png" id="9_tower"]
-[ext_resource type="Texture2D" uid="uid://5obq12pywmp1" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/House1.png" id="10_h1"]
-[ext_resource type="Texture2D" uid="uid://buthooba8udbk" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/House2.png" id="11_h2"]
-[ext_resource type="Texture2D" uid="uid://o0p135gufff1" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/House3.png" id="12_h3"]
-[ext_resource type="Texture2D" uid="uid://dbrt7n6q6ru1x" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree1.png" id="13_t1"]
-[ext_resource type="Texture2D" uid="uid://xgoyt8fegf8s" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree2.png" id="14_t2"]
-[ext_resource type="Texture2D" uid="uid://ddi2jujrhcg4h" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree3.png" id="15_t3"]
-[ext_resource type="Texture2D" uid="uid://cqbvcwppkna2n" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree4.png" id="16_t4"]
+[ext_resource type="AudioStream" uid="uid://br6chjqf5nncj" path="res://asserts/Sound/power-off.mp3" id="2_uclwg"]
+[ext_resource type="Script" uid="uid://bnilj84omgjda" path="res://Scripts/Level/level_ambiance.gd" id="3_amb"]
 [ext_resource type="Texture2D" uid="uid://bkp53ymdlo1xb" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe1.png" id="17_b1"]
-[ext_resource type="Texture2D" uid="uid://brp14v3ut1i3u" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe2.png" id="18_b2"]
 [ext_resource type="Texture2D" uid="uid://kn8e5ld6w3fs" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks/Rock1.png" id="19_r1"]
-[ext_resource type="Texture2D" uid="uid://cw7uhggcash7o" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks/Rock2.png" id="20_r2"]
 [ext_resource type="Script" uid="uid://be1jkty7ykyeo" path="res://Scripts/boxes.gd" id="20_uclwg"]
 [ext_resource type="PackedScene" uid="uid://ddoq05nx83vdp" path="res://Scene/frozen.tscn" id="20_w38ni"]
-[ext_resource type="Texture2D" uid="uid://c6070ujeu8bf2" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks/Rock3.png" id="21_r3"]
-[ext_resource type="Texture2D" uid="uid://c1wdiogav23pq" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 1.png" id="22_g1"]
-[ext_resource type="Texture2D" uid="uid://hn55xth3s2f3" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Meat/Sheep/Sheep_Idle.png" id="23_sheep"]
-
-[sub_resource type="Gradient" id="Gradient_sky"]
-offsets = PackedFloat32Array(0, 0.35, 0.72, 1)
-colors = PackedColorArray(0.18, 0.44, 0.74, 1, 0.41, 0.7, 0.89, 1, 0.8, 0.91, 0.96, 1, 0.98, 0.91, 0.74, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_sky"]
-gradient = SubResource("Gradient_sky")
-width = 16
-height = 256
-fill_from = Vector2(0.5, 0)
-fill_to = Vector2(0.5, 1)
-
-[sub_resource type="Gradient" id="Gradient_sun_outer"]
-offsets = PackedFloat32Array(0, 0.35, 1)
-colors = PackedColorArray(1, 0.96, 0.76, 0.65, 1, 0.92, 0.62, 0.22, 1, 0.88, 0.55, 0)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_sun_outer"]
-gradient = SubResource("Gradient_sun_outer")
-width = 256
-height = 256
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.5, 0)
-
-[sub_resource type="Gradient" id="Gradient_sun_core"]
-offsets = PackedFloat32Array(0, 0.75, 1)
-colors = PackedColorArray(1, 0.99, 0.9, 1, 1, 0.94, 0.72, 0.95, 1, 0.9, 0.6, 0)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_sun_core"]
-gradient = SubResource("Gradient_sun_core")
-width = 128
-height = 128
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.5, 0)
-
-[sub_resource type="AtlasTexture" id="AT_t1_0"]
-atlas = ExtResource("13_t1")
-region = Rect2(0, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t1_1"]
-atlas = ExtResource("13_t1")
-region = Rect2(192, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t1_2"]
-atlas = ExtResource("13_t1")
-region = Rect2(384, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t1_3"]
-atlas = ExtResource("13_t1")
-region = Rect2(576, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t1_4"]
-atlas = ExtResource("13_t1")
-region = Rect2(768, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t1_5"]
-atlas = ExtResource("13_t1")
-region = Rect2(960, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t1_6"]
-atlas = ExtResource("13_t1")
-region = Rect2(1152, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t1_7"]
-atlas = ExtResource("13_t1")
-region = Rect2(1344, 0, 192, 256)
-
-[sub_resource type="SpriteFrames" id="SF_t1"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AT_t1_0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t1_1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t1_2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t1_3")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t1_4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t1_5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t1_6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t1_7")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 6.0
-}]
-
-[sub_resource type="AtlasTexture" id="AT_t3_0"]
-atlas = ExtResource("15_t3")
-region = Rect2(0, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t3_1"]
-atlas = ExtResource("15_t3")
-region = Rect2(192, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t3_2"]
-atlas = ExtResource("15_t3")
-region = Rect2(384, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t3_3"]
-atlas = ExtResource("15_t3")
-region = Rect2(576, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t3_4"]
-atlas = ExtResource("15_t3")
-region = Rect2(768, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t3_5"]
-atlas = ExtResource("15_t3")
-region = Rect2(960, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t3_6"]
-atlas = ExtResource("15_t3")
-region = Rect2(1152, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t3_7"]
-atlas = ExtResource("15_t3")
-region = Rect2(1344, 0, 192, 192)
-
-[sub_resource type="SpriteFrames" id="SF_t3"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AT_t3_0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t3_1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t3_2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t3_3")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t3_4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t3_5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t3_6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t3_7")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 6.5
-}]
-
-[sub_resource type="AtlasTexture" id="AT_t2_0"]
-atlas = ExtResource("14_t2")
-region = Rect2(0, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t2_1"]
-atlas = ExtResource("14_t2")
-region = Rect2(192, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t2_2"]
-atlas = ExtResource("14_t2")
-region = Rect2(384, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t2_3"]
-atlas = ExtResource("14_t2")
-region = Rect2(576, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t2_4"]
-atlas = ExtResource("14_t2")
-region = Rect2(768, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t2_5"]
-atlas = ExtResource("14_t2")
-region = Rect2(960, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t2_6"]
-atlas = ExtResource("14_t2")
-region = Rect2(1152, 0, 192, 256)
-
-[sub_resource type="AtlasTexture" id="AT_t2_7"]
-atlas = ExtResource("14_t2")
-region = Rect2(1344, 0, 192, 256)
-
-[sub_resource type="SpriteFrames" id="SF_t2"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AT_t2_0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t2_1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t2_2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t2_3")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t2_4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t2_5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t2_6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t2_7")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.5
-}]
-
-[sub_resource type="AtlasTexture" id="AT_t4_0"]
-atlas = ExtResource("16_t4")
-region = Rect2(0, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t4_1"]
-atlas = ExtResource("16_t4")
-region = Rect2(192, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t4_2"]
-atlas = ExtResource("16_t4")
-region = Rect2(384, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t4_3"]
-atlas = ExtResource("16_t4")
-region = Rect2(576, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t4_4"]
-atlas = ExtResource("16_t4")
-region = Rect2(768, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t4_5"]
-atlas = ExtResource("16_t4")
-region = Rect2(960, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t4_6"]
-atlas = ExtResource("16_t4")
-region = Rect2(1152, 0, 192, 192)
-
-[sub_resource type="AtlasTexture" id="AT_t4_7"]
-atlas = ExtResource("16_t4")
-region = Rect2(1344, 0, 192, 192)
-
-[sub_resource type="SpriteFrames" id="SF_t4"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AT_t4_0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t4_1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t4_2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t4_3")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t4_4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t4_5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t4_6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_t4_7")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
+[ext_resource type="AudioStream" uid="uid://dxi4s6m2rwh0t" path="res://asserts/Sound/walk.mp3" id="20_xg5g8"]
+[ext_resource type="AudioStream" uid="uid://df3321f0yp0wo" path="res://asserts/Sound/power_on.mp3" id="22_442u8"]
+[ext_resource type="AudioStream" uid="uid://b5mxll1ff1e4m" path="res://asserts/Sound/lava-death.mp3" id="22_uclwg"]
+[ext_resource type="AudioStream" uid="uid://cwld1ufo7i8q6" path="res://asserts/Sound/unlock.mp3" id="24_fxl23"]
+[ext_resource type="AudioStream" uid="uid://cggxuw08qdhhr" path="res://asserts/Sound/lava-bubbling.mp3" id="27_p7b0h"]
+[ext_resource type="PackedScene" uid="uid://cxfyurfu86cyc" path="res://Levels/level_2.tscn" id="29_lvl2"]
+[ext_resource type="Script" path="res://Scripts/Level/level_1_tutorial.gd" id="30_tut"]
 
 [sub_resource type="AtlasTexture" id="AT_b1_0"]
 atlas = ExtResource("17_b1")
@@ -377,131 +81,72 @@ animations = [{
 "speed": 6.0
 }]
 
-[sub_resource type="AtlasTexture" id="AT_b2_0"]
-atlas = ExtResource("18_b2")
-region = Rect2(0, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b2_1"]
-atlas = ExtResource("18_b2")
-region = Rect2(128, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b2_2"]
-atlas = ExtResource("18_b2")
-region = Rect2(256, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b2_3"]
-atlas = ExtResource("18_b2")
-region = Rect2(384, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b2_4"]
-atlas = ExtResource("18_b2")
-region = Rect2(512, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b2_5"]
-atlas = ExtResource("18_b2")
-region = Rect2(640, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b2_6"]
-atlas = ExtResource("18_b2")
-region = Rect2(768, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b2_7"]
-atlas = ExtResource("18_b2")
-region = Rect2(896, 0, 128, 128)
-
-[sub_resource type="SpriteFrames" id="SF_b2"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AT_b2_0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b2_1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b2_2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b2_3")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b2_4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b2_5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b2_6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b2_7")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.5
-}]
-
-[sub_resource type="AtlasTexture" id="AT_sheep_0"]
-atlas = ExtResource("23_sheep")
-region = Rect2(0, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_sheep_1"]
-atlas = ExtResource("23_sheep")
-region = Rect2(128, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_sheep_2"]
-atlas = ExtResource("23_sheep")
-region = Rect2(256, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_sheep_3"]
-atlas = ExtResource("23_sheep")
-region = Rect2(384, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_sheep_4"]
-atlas = ExtResource("23_sheep")
-region = Rect2(512, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_sheep_5"]
-atlas = ExtResource("23_sheep")
-region = Rect2(640, 0, 128, 128)
-
-[sub_resource type="SpriteFrames" id="SF_sheep"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AT_sheep_0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_sheep_1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_sheep_2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_sheep_3")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_sheep_4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_sheep_5")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 6.0
-}]
-
-[sub_resource type="Gradient" id="Gradient_mote"]
-offsets = PackedFloat32Array(0, 0.35, 1)
-colors = PackedColorArray(1, 0.96, 0.72, 0, 1, 0.96, 0.72, 0.85, 1, 0.96, 0.72, 0)
-
-[sub_resource type="GradientTexture2D" id="GT_mote"]
-gradient = SubResource("Gradient_mote")
-width = 16
-height = 16
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.5, 0)
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w38ni"]
+texture = ExtResource("2_3mhv4")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+5:3/0 = 0
+5:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -26.500923, 32, -25.954514, 32, 32, -32, 32)
+6:3/0 = 0
+6:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:3/0 = 0
+7:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -26.500923, 32, -25.954514, 32, 32, -32, 32)
+8:3/0 = 0
+8:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+0:4/0 = 0
+0:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+3:4/0 = 0
+3:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+5:4/0 = 0
+5:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+6:4/0 = 0
+6:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+7:4/0 = 0
+7:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+8:4/0 = 0
+8:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+0:5/0 = 0
+0:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+3:5/0 = 0
+3:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+5:5/0 = 0
+5:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+6:5/0 = 0
+6:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+7:5/0 = 0
+7:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+8:5/0 = 0
+8:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1rr3k"]
 texture = ExtResource("2_3mhv4")
@@ -599,6 +244,7 @@ texture_region_size = Vector2i(64, 64)
 tile_size = Vector2i(64, 64)
 physics_layer_0/collision_layer = 1
 sources/2 = SubResource("TileSetAtlasSource_1rr3k")
+sources/0 = SubResource("TileSetAtlasSource_w38ni")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w38ni"]
 size = Vector2(64, 1600)
@@ -606,8 +252,33 @@ size = Vector2(64, 1600)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uclwg"]
 size = Vector2(2600, 64)
 
+[sub_resource type="AudioStreamMP3" id="AudioStreamMP3_xg5g8"]
+data = PackedByteArray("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")
+
+[sub_resource type="Gradient" id="Gradient_lava_dot"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(1, 0.25, 0.1, 1, 0.95, 0.05, 0.03, 0.9, 0.6, 0.02, 0.02, 0)
+
+[sub_resource type="GradientTexture2D" id="GT_lava_dot"]
+gradient = SubResource("Gradient_lava_dot")
+width = 16
+height = 16
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_lava_ramp"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0.3, 0.08, 1, 0.95, 0.05, 0.03, 0.95, 0.5, 0.02, 0.02, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8x6gh"]
+size = Vector2(64, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h8aii"]
+
 [node name="Level1" type="Node2D" unique_id=838012918]
 script = ExtResource("3_amb")
+next_level = ExtResource("29_lvl2")
 
 [node name="Timer" type="Timer" parent="." unique_id=1963428405]
 wait_time = 2.0
@@ -616,216 +287,24 @@ autostart = true
 [node name="WarmTint" type="CanvasModulate" parent="." unique_id=1702223393]
 color = Color(1, 0.985, 0.955, 1)
 
-[node name="Sky" type="Node2D" parent="." unique_id=1755311198]
-z_index = -100
-
-[node name="SkyGradient" type="Sprite2D" parent="Sky" unique_id=1438693147]
-scale = Vector2(280, 11)
-texture = SubResource("GradientTexture2D_sky")
-
-[node name="SunHaloOuter" type="Sprite2D" parent="Sky" unique_id=1187187652]
-position = Vector2(520, -340)
-scale = Vector2(2.6, 2.6)
-texture = SubResource("GradientTexture2D_sun_outer")
-
-[node name="SunCore" type="Sprite2D" parent="Sky" unique_id=1909032087]
-position = Vector2(520, -340)
-scale = Vector2(1.5, 1.5)
-texture = SubResource("GradientTexture2D_sun_core")
-
-[node name="Mountains" type="Node2D" parent="." unique_id=1550011945]
-z_index = -50
-
-[node name="FarPeaks" type="Polygon2D" parent="Mountains" unique_id=1902030145]
-color = Color(0.42, 0.62, 0.78, 0.58)
-polygon = PackedVector2Array(-1800, 750, -1550, 210, -1260, 30, -960, 190, -680, -40, -390, 170, -110, 10, 210, 220, 490, -10, 810, 180, 1090, 20, 1380, 210, 1800, 750)
-
-[node name="MidHills" type="Polygon2D" parent="Mountains" unique_id=765290495]
-color = Color(0.32, 0.56, 0.58, 0.78)
-polygon = PackedVector2Array(-1800, 750, -1420, 310, -1110, 220, -820, 340, -510, 190, -190, 320, 150, 160, 460, 300, 760, 180, 1080, 280, 1460, 210, 1800, 750)
-
-[node name="NearMeadows" type="Polygon2D" parent="Mountains" unique_id=1442692506]
-color = Color(0.28, 0.52, 0.41, 0.88)
-polygon = PackedVector2Array(-1800, 750, -1350, 390, -960, 340, -610, 410, -290, 320, 40, 395, 360, 305, 690, 380, 1030, 325, 1380, 385, 1800, 750)
-
-[node name="BackgroundDecor" type="Node2D" parent="." unique_id=616740641]
-z_index = -10
-
-[node name="Castle" type="Sprite2D" parent="BackgroundDecor" unique_id=989270496]
-position = Vector2(280, 360)
-scale = Vector2(1.35, 1.35)
-texture = ExtResource("8_castle")
-
-[node name="LeftTower" type="Sprite2D" parent="BackgroundDecor" unique_id=67042789]
-position = Vector2(-990, 285.1)
-scale = Vector2(1.15, 1.15)
-texture = ExtResource("9_tower")
-
-[node name="RightTower" type="Sprite2D" parent="BackgroundDecor" unique_id=822181047]
-position = Vector2(1040, 221.1)
-scale = Vector2(1.15, 1.15)
-texture = ExtResource("9_tower")
-
-[node name="House1" type="Sprite2D" parent="BackgroundDecor" unique_id=111823542]
-position = Vector2(-460, 448.6)
-scale = Vector2(1.05, 1.05)
-texture = ExtResource("10_h1")
-
-[node name="House2" type="Sprite2D" parent="BackgroundDecor" unique_id=610718253]
-position = Vector2(565, 444)
-texture = ExtResource("11_h2")
-
-[node name="House3" type="Sprite2D" parent="BackgroundDecor" unique_id=629319247]
-position = Vector2(755, 390.4)
-scale = Vector2(0.95, 0.95)
-texture = ExtResource("12_h3")
-
-[node name="TreeL1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1647713852]
-position = Vector2(-780, 337.2)
-scale = Vector2(1.15, 1.15)
-sprite_frames = SubResource("SF_t1")
-autoplay = "default"
-speed_scale = 0.9
-
-[node name="TreeL2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1787272657]
-position = Vector2(-685, 387.6)
-scale = Vector2(1.05, 1.05)
-sprite_frames = SubResource("SF_t3")
-autoplay = "default"
-speed_scale = 1.05
-flip_h = true
-
-[node name="TreeL3" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=557471213]
-position = Vector2(-1090, 277.4)
-scale = Vector2(1.05, 1.05)
-sprite_frames = SubResource("SF_t2")
-autoplay = "default"
-speed_scale = 0.85
-
-[node name="TreeCL" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1522129640]
-position = Vector2(-340, 395.2)
-scale = Vector2(0.95, 0.95)
-sprite_frames = SubResource("SF_t4")
-autoplay = "default"
-speed_scale = 1.1
-
-[node name="TreeC1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=956278611]
-position = Vector2(70, 441.6)
-scale = Vector2(1.2, 1.2)
-sprite_frames = SubResource("SF_t3")
-autoplay = "default"
-speed_scale = 0.92
-
-[node name="TreeC2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1508602875]
-position = Vector2(485, 391)
-scale = Vector2(1.18, 1.18)
-sprite_frames = SubResource("SF_t2")
-autoplay = "default"
-flip_h = true
-
-[node name="TreeR1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1484418869]
-position = Vector2(890, 283.8)
-scale = Vector2(1.05, 1.05)
-sprite_frames = SubResource("SF_t1")
-autoplay = "default"
-speed_scale = 0.95
-flip_h = true
-
-[node name="TreeR2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=28783646]
-position = Vector2(960, 331.7)
-scale = Vector2(0.9, 0.9)
-sprite_frames = SubResource("SF_t3")
-autoplay = "default"
-speed_scale = 1.08
-
-[node name="Bush1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1340697722]
-position = Vector2(-565, 508)
-sprite_frames = SubResource("SF_b1")
-autoplay = "default"
-
-[node name="Bush2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1868748055]
-position = Vector2(-215, 447.7)
-scale = Vector2(0.9, 0.9)
-sprite_frames = SubResource("SF_b2")
-autoplay = "default"
-flip_h = true
-
-[node name="Bush3" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=646587894]
-position = Vector2(-20, 509.5)
-scale = Vector2(0.85, 0.85)
-sprite_frames = SubResource("SF_b1")
-autoplay = "default"
-flip_h = true
-
-[node name="Bush4" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1478495693]
-position = Vector2(435, 511)
-sprite_frames = SubResource("SF_b2")
-autoplay = "default"
-
-[node name="Bush5" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1975950128]
-position = Vector2(920, 381)
-scale = Vector2(0.9, 0.9)
-sprite_frames = SubResource("SF_b1")
-autoplay = "default"
-
-[node name="Bush6" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=569045532]
-position = Vector2(-900, 384.1)
-scale = Vector2(0.85, 0.85)
-sprite_frames = SubResource("SF_b2")
-autoplay = "default"
-
-[node name="Gold1" type="Sprite2D" parent="BackgroundDecor" unique_id=1722427497]
-position = Vector2(1095, 317)
-scale = Vector2(0.9, 0.9)
-texture = ExtResource("22_g1")
-
-[node name="Gold2" type="Sprite2D" parent="BackgroundDecor" unique_id=1651378069]
-position = Vector2(-725, 446)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("22_g1")
-flip_h = true
-
-[node name="Rock1" type="Sprite2D" parent="BackgroundDecor" unique_id=1343062885]
-position = Vector2(-600, 502)
-texture = ExtResource("19_r1")
-
-[node name="Rock2" type="Sprite2D" parent="BackgroundDecor" unique_id=1223087064]
-position = Vector2(395, 502.7)
-scale = Vector2(0.9, 0.9)
-texture = ExtResource("20_r2")
-
-[node name="Rock3" type="Sprite2D" parent="BackgroundDecor" unique_id=561015036]
-position = Vector2(525, 504)
-texture = ExtResource("21_r3")
-
-[node name="Sheep1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=2031413496]
-position = Vector2(-280, 440.2)
-scale = Vector2(0.92, 0.92)
-sprite_frames = SubResource("SF_sheep")
-autoplay = "default"
-speed_scale = 0.85
-
-[node name="Sheep2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=2033746787]
-position = Vector2(150, 504.8)
-scale = Vector2(0.88, 0.88)
-sprite_frames = SubResource("SF_sheep")
-autoplay = "default"
-speed_scale = 1.05
-flip_h = true
-
-[node name="Sheep3" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=254765152]
-position = Vector2(680, 440.8)
-scale = Vector2(0.88, 0.88)
-sprite_frames = SubResource("SF_sheep")
-autoplay = "default"
-speed_scale = 0.9
+[node name="Background" parent="." unique_id=2017541423 instance=ExtResource("2_34erp")]
 
 [node name="Player" parent="." unique_id=1576100322 instance=ExtResource("2_dilhk")]
 z_index = 2
-position = Vector2(-429, 418)
+position = Vector2(-429, -64)
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="Player" unique_id=138672140]
+position = Vector2(401, 570)
+scale = Vector2(8.959999, 1.56)
+stream = ExtResource("22_uclwg")
+
+[node name="AudioStreamPlayer2D3" type="AudioStreamPlayer2D" parent="Player" unique_id=1454143044]
+stream = ExtResource("20_xg5g8")
+volume_db = -12.806
 
 [node name="ForegroundDecor" type="Node2D" parent="." unique_id=2130326264]
 z_index = 5
+position = Vector2(0, -64)
 
 [node name="FgBushL" type="AnimatedSprite2D" parent="ForegroundDecor" unique_id=1385483503]
 modulate = Color(0.85, 0.94, 0.88, 1)
@@ -840,29 +319,14 @@ position = Vector2(990, 311.6)
 scale = Vector2(1.15, 1.15)
 texture = ExtResource("19_r1")
 
-[node name="SunMotes" type="CPUParticles2D" parent="." unique_id=939485825]
-z_index = 10
-position = Vector2(0, 60)
-amount = 38
-texture = SubResource("GT_mote")
-lifetime = 9.0
-preprocess = 6.0
-emission_shape = 3
-emission_rect_extents = Vector2(1150, 500)
-direction = Vector2(0.6, -0.4)
-gravity = Vector2(0, -6)
-initial_velocity_min = 8.0
-initial_velocity_max = 24.0
-scale_amount_min = 0.45
-scale_amount_max = 1.05
-
 [node name="Boundary" type="Node" parent="." unique_id=436696172]
 
 [node name="Camera2D" type="Camera2D" parent="Boundary" unique_id=1219216739]
 zoom = Vector2(0.5, 0.5)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="Boundary" unique_id=1715259007]
-tile_map_data = PackedByteArray("AADu/wYAAgAGAAMAAADu/wcAAgAGAAQAAADu/wgAAgAGAAQAAADu/wkAAgAFAAQAAADu/woAAgAFAAQAAADv/wYAAgAGAAMAAADv/wcAAgAGAAQAAADv/wgAAgAGAAQAAADv/wkAAgAGAAQAAADv/woAAgAGAAQAAADw/wYAAgAGAAMAAADw/wcAAgAGAAQAAADw/wgAAgAGAAQAAADw/wkAAgAGAAQAAADw/woAAgAGAAQAAADx/wYAAgAGAAMAAADx/wcAAgAGAAQAAADx/wgAAgAGAAQAAADx/wkAAgAGAAQAAADx/woAAgAGAAQAAADy/wYAAgAHAAMAAADy/wcAAgAHAAQAAADy/wgAAgAGAAQAAADy/wkAAgAGAAQAAADy/woAAgAGAAQAAADz/wcAAgAGAAMAAADz/wgAAgAGAAQAAADz/wkAAgAGAAQAAADz/woAAgAGAAQAAAD0/wcAAgAGAAMAAAD0/wgAAgAGAAQAAAD0/wkAAgAGAAQAAAD0/woAAgAGAAQAAAD1/wcAAgAHAAMAAAD1/wgAAgAHAAQAAAD1/wkAAgAGAAQAAAD1/woAAgAGAAQAAAD2/wgAAgAGAAMAAAD2/wkAAgAGAAQAAAD2/woAAgAGAAQAAAD3/wgAAgAGAAMAAAD3/wkAAgAGAAQAAAD3/woAAgAGAAQAAAD4/wgAAgAGAAMAAAD4/wkAAgAGAAQAAAD4/woAAgAGAAQAAAD5/wgAAgAGAAMAAAD5/wkAAgAGAAQAAAD5/woAAgAGAAQAAAD6/wcAAgAAAAMAAAD6/wgAAgAGAAMAAAD6/wkAAgAGAAQAAAD6/woAAgAGAAQAAAD7/wcAAgABAAMAAAD7/wgAAgAGAAMAAAD7/wkAAgAGAAQAAAD7/woAAgAGAAQAAAD8/wcAAgABAAMAAAD8/wgAAgAGAAMAAAD8/wkAAgAGAAQAAAD8/woAAgAGAAQAAAD9/wcAAgABAAMAAAD9/wgAAgAGAAMAAAD9/wkAAgAGAAQAAAD9/woAAgAGAAQAAAD+/wcAAgACAAMAAAD+/wgAAgACAAMAAAD+/wkAAgAGAAQAAAD+/woAAgAGAAQAAAD//wkAAgAGAAQAAAD//woAAgAGAAQAAAAAAAkAAgAGAAQAAAAAAAoAAgAGAAQAAAABAAkAAgAGAAQAAAABAAoAAgAGAAQAAAACAAkAAgAGAAQAAAACAAoAAgAGAAQAAAADAAkAAgAGAAQAAAADAAoAAgAGAAQAAAAEAAkAAgAGAAQAAAAEAAoAAgAGAAQAAAAFAAkAAgAGAAQAAAAFAAoAAgAGAAQAAAAGAAgAAgAGAAMAAAAGAAkAAgAGAAQAAAAGAAoAAgAGAAQAAAAHAAgAAgAGAAMAAAAHAAkAAgAGAAQAAAAHAAoAAgAGAAQAAAAIAAgAAgAGAAMAAAAIAAkAAgAGAAQAAAAIAAoAAgAGAAQAAAAJAAgAAgAGAAMAAAAJAAkAAgAGAAQAAAAJAAoAAgAGAAQAAAAKAAcAAgAFAAMAAAAKAAgAAgAFAAQAAAAKAAkAAgAGAAQAAAAKAAoAAgAGAAQAAAALAAcAAgAGAAMAAAALAAgAAgAGAAQAAAALAAkAAgAGAAQAAAALAAoAAgAGAAQAAAAMAAcAAgAGAAMAAAAMAAgAAgAGAAQAAAAMAAkAAgAGAAQAAAAMAAoAAgAGAAQAAAANAAYAAgAFAAMAAAANAAcAAgAFAAQAAAANAAgAAgAGAAQAAAANAAkAAgAGAAQAAAANAAoAAgAGAAQAAAAOAAYAAgAGAAMAAAAOAAcAAgAGAAQAAAAOAAgAAgAGAAQAAAAOAAkAAgAGAAQAAAAOAAoAAgAGAAQAAAAPAAUAAgAFAAMAAAAPAAYAAgAFAAQAAAAPAAcAAgAGAAQAAAAPAAgAAgAGAAQAAAAPAAkAAgAGAAQAAAAPAAoAAgAGAAQAAAAQAAUAAgAGAAMAAAAQAAYAAgAGAAQAAAAQAAcAAgAGAAQAAAAQAAgAAgAGAAQAAAAQAAkAAgAGAAQAAAAQAAoAAgAGAAQAAAARAAUAAgAGAAMAAAARAAYAAgAGAAQAAAARAAcAAgAGAAQAAAARAAgAAgAGAAQAAAARAAkAAgAHAAQAAAARAAoAAgAHAAQAAAAFAAgAAgABAAMAAAAEAAgAAgAAAAMAAAA=")
+position = Vector2(0, -64)
+tile_map_data = PackedByteArray("AADu/wYAAgAGAAMAAADu/wcAAgAGAAQAAADu/wgAAgAGAAQAAADu/wkAAgAFAAQAAADu/woAAgAFAAQAAADv/wYAAgAGAAMAAADv/wcAAgAGAAQAAADv/wgAAgAGAAQAAADv/wkAAgAGAAQAAADv/woAAgAGAAQAAADw/wYAAgAGAAMAAADw/wcAAgAGAAQAAADw/wgAAgAGAAQAAADw/wkAAgAGAAQAAADw/woAAgAGAAQAAADx/wYAAgAGAAMAAADx/wcAAgAGAAQAAADx/wgAAgAGAAQAAADx/wkAAgAGAAQAAADx/woAAgAGAAQAAADy/wYAAgAHAAMAAADy/wcAAgAHAAQAAADy/wgAAgAGAAQAAADy/wkAAgAGAAQAAADy/woAAgAGAAQAAADz/wcAAgAGAAMAAADz/wgAAgAGAAQAAADz/wkAAgAGAAQAAADz/woAAgAGAAQAAAD0/wcAAgAGAAMAAAD0/wgAAgAGAAQAAAD0/wkAAgAGAAQAAAD0/woAAgAGAAQAAAD1/wcAAgAHAAMAAAD1/wgAAgAHAAQAAAD1/wkAAgAGAAQAAAD1/woAAgAGAAQAAAD2/wgAAgAGAAMAAAD2/wkAAgAGAAQAAAD2/woAAgAGAAQAAAD3/wgAAgAGAAMAAAD3/wkAAgAGAAQAAAD3/woAAgAGAAQAAAD4/wgAAgAGAAMAAAD4/wkAAgAGAAQAAAD4/woAAgAGAAQAAAD5/wgAAgAGAAMAAAD5/wkAAgAGAAQAAAD5/woAAgAGAAQAAAD6/wcAAgAAAAMAAAD6/wgAAgAGAAMAAAD6/wkAAgAGAAQAAAD6/woAAgAGAAQAAAD7/wcAAgABAAMAAAD7/wgAAgAGAAMAAAD7/wkAAgAGAAQAAAD7/woAAgAGAAQAAAD8/wcAAgABAAMAAAD8/wgAAgAGAAMAAAD8/wkAAgAGAAQAAAD8/woAAgAGAAQAAAD9/wcAAgABAAMAAAD9/wgAAgAGAAMAAAD9/wkAAgAGAAQAAAD9/woAAgAGAAQAAAD+/wcAAgACAAMAAAD+/wgAAgACAAMAAAD+/wkAAgAGAAQAAAD+/woAAgAGAAQAAAD//woAAgAGAAQAAAAAAAkAAAAGAAMAAAAAAAoAAgAGAAQAAAABAAkAAAAGAAMAAAABAAoAAgAGAAQAAAACAAkAAAAGAAMAAAACAAoAAgAGAAQAAAADAAkAAAAGAAMAAAADAAoAAgAGAAQAAAAEAAkAAgAGAAQAAAAEAAoAAgAGAAQAAAAFAAkAAgAGAAQAAAAFAAoAAgAGAAQAAAAGAAgAAgAGAAMAAAAGAAkAAgAGAAQAAAAGAAoAAgAGAAQAAAAHAAgAAgAGAAMAAAAHAAkAAgAGAAQAAAAHAAoAAgAGAAQAAAAIAAgAAgAGAAMAAAAIAAkAAgAGAAQAAAAIAAoAAgAGAAQAAAAJAAgAAgAGAAMAAAAJAAkAAgAGAAQAAAAJAAoAAgAGAAQAAAAKAAkAAgAGAAQAAAAKAAoAAgAGAAQAAAALAAkAAgAGAAQAAAALAAoAAgAGAAQAAAAMAAkAAgAGAAQAAAAMAAoAAgAGAAQAAAANAAkAAgAGAAQAAAANAAoAAgAGAAQAAAAOAAkAAgAGAAQAAAAOAAoAAgAGAAQAAAAPAAUAAgAFAAMAAAAPAAYAAgAFAAQAAAAPAAcAAgAGAAQAAAAPAAgAAgAGAAQAAAAPAAkAAgAGAAQAAAAPAAoAAgAGAAQAAAAQAAUAAgAGAAMAAAAQAAYAAgAGAAQAAAAQAAcAAgAGAAQAAAAQAAgAAgAGAAQAAAAQAAkAAgAGAAQAAAAQAAoAAgAGAAQAAAARAAUAAgAGAAMAAAARAAYAAgAGAAQAAAARAAcAAgAGAAQAAAARAAgAAgAGAAQAAAARAAkAAgAHAAQAAAARAAoAAgAHAAQAAAAFAAgAAgABAAMAAAAEAAgAAgAAAAMAAAD//wkAAAAGAAMAAAAKAAgAAgABAAMAAAALAAgAAgABAAMAAAAMAAgAAgABAAMAAAANAAgAAgABAAMAAAAOAAgAAgABAAMAAADv/wsAAgAGAAQAAADw/wsAAgAGAAQAAADx/wsAAgAGAAQAAADy/wsAAgAGAAQAAADz/wsAAgAGAAQAAAD0/wsAAgAGAAQAAAD1/wsAAgAGAAQAAAD2/wsAAgAGAAQAAAD3/wsAAgAGAAQAAAD4/wsAAgAGAAQAAAD5/wsAAgAGAAQAAAD6/wsAAgAGAAQAAAD7/wsAAgAGAAQAAAD8/wsAAgAGAAQAAAD9/wsAAgAGAAQAAAD+/wsAAgAGAAQAAAD//wsAAgAGAAQAAAAAAAsAAgAGAAQAAAABAAsAAgAGAAQAAAACAAsAAgAGAAQAAAADAAsAAgAGAAQAAAAEAAsAAgAGAAQAAAAFAAsAAgAGAAQAAAAGAAsAAgAGAAQAAAAHAAsAAgAGAAQAAAAIAAsAAgAGAAQAAAAJAAsAAgAGAAQAAAAKAAsAAgAGAAQAAAALAAsAAgAGAAQAAAAMAAsAAgAGAAQAAAANAAsAAgAGAAQAAAAOAAsAAgAGAAQAAAAPAAsAAgAGAAQAAAAQAAsAAgAGAAQAAADu/wsAAgAFAAQAAAARAAsAAgAHAAQAAAA=")
 tile_set = SubResource("TileSet_hsj5a")
 
 [node name="WorldBounds" type="StaticBody2D" parent="Boundary" unique_id=1356769479]
@@ -881,8 +345,67 @@ shape = SubResource("RectangleShape2D_uclwg")
 
 [node name="Boxes" type="Node" parent="." unique_id=1565133903]
 script = ExtResource("20_uclwg")
+sound_on = ExtResource("22_442u8")
+sound_off = ExtResource("2_uclwg")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="Boxes" unique_id=1650581358]
+unique_name_in_owner = true
+position = Vector2(1.9073486e-06, -64)
+stream = SubResource("AudioStreamMP3_xg5g8")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Boxes" unique_id=1810281477]
+stream = ExtResource("24_fxl23")
 
 [node name="box" parent="Boxes" unique_id=233572928 instance=ExtResource("20_w38ni")]
-position = Vector2(-951, 310)
+position = Vector2(-936, 164)
+
+[node name="box2" parent="Boxes" unique_id=856478154 instance=ExtResource("20_w38ni")]
+position = Vector2(1016, 111)
+
+[node name="Lava" type="Area2D" parent="." unique_id=154039]
+position = Vector2(-28, 506)
+scale = Vector2(8.959999, 1.56)
+collision_layer = 0
+collision_mask = 2
+
+[node name="LavaParticles" type="CPUParticles2D" parent="Lava" unique_id=967661593]
+z_index = 6
+position = Vector2(13.616072, 24.358978)
+scale = Vector2(0.065, 2.226)
+amount = 15
+texture = SubResource("GT_lava_dot")
+lifetime = 1.6
+preprocess = 1.5
+emission_shape = 3
+emission_rect_extents = Vector2(280, 10)
+direction = Vector2(0, -1)
+spread = 22.0
+gravity = Vector2(0, -55)
+initial_velocity_min = 1.0
+initial_velocity_max = 30.0
+scale_amount_min = 0.6
+scale_amount_max = 1.45
+color_ramp = SubResource("Gradient_lava_ramp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Lava" unique_id=1432262397]
+shape = SubResource("RectangleShape2D_8x6gh")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Lava" unique_id=1058046379]
+stream = ExtResource("27_p7b0h")
+volume_db = -2.6
+
+[node name="Tutorial" type="Node2D" parent="."]
+script = ExtResource("30_tut")
+
+[node name="Win box" type="Area2D" parent="." unique_id=828195792]
+position = Vector2(1054, 222)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Win box" unique_id=1686272546]
+scale = Vector2(7.214209, 7.6452556)
+shape = SubResource("RectangleShape2D_h8aii")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Lava" to="Player" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Win box" to="." method="_on_area_2d_body_entered"]

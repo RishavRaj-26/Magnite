@@ -3,7 +3,6 @@ extends Node
 const FROZEN_SCENE := preload("res://Scene/frozen.tscn")
 const MOVABLE_SCENE := preload("res://Scene/movable.tscn")
 
-var is_frozen := true # Boxes in level_1.tscn start as frozen RigidBody2D
 var pairs: Array[Dictionary] = []
 
 
@@ -14,6 +13,8 @@ func _ready() -> void:
 			var m := MOVABLE_SCENE.instantiate() as CharacterBody2D
 			pairs.append({ "frozen": child, "movable": m })
 
+@export var sound_on :AudioStream
+@export var sound_off :AudioStream
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("activate"):
@@ -24,12 +25,8 @@ func spawn_box(spawn_pos: Vector2) -> void:
 	var f := FROZEN_SCENE.instantiate() as RigidBody2D
 	var m := MOVABLE_SCENE.instantiate() as CharacterBody2D
 
-	if is_frozen:
-		add_child(f)
-		f.global_position = spawn_pos
-	else:
-		add_child(m)
-		m.global_position = spawn_pos
+	add_child(f)
+	f.global_position = spawn_pos
 
 	pairs.append({ "frozen": f, "movable": m })
 
@@ -40,8 +37,10 @@ func _toggle_all() -> void:
 		var m: CharacterBody2D = pair["movable"]
 		if not is_instance_valid(f) or not is_instance_valid(m):
 			continue
+		if not f.done:
+			continue
 
-		if is_frozen:
+		if f.is_inside_tree():
 			# Frozen (RigidBody2D) -> Movable (CharacterBody2D)
 			var pos := f.global_position
 			var rot := f.global_rotation
@@ -51,7 +50,9 @@ func _toggle_all() -> void:
 			m.global_position = pos
 			m.global_rotation = rot
 			m.velocity = vel
-		else:
+			%AudioStreamPlayer2D2.stream=sound_on
+			%AudioStreamPlayer2D2.play()
+		elif m.is_inside_tree():
 			# Movable (CharacterBody2D) -> Frozen (RigidBody2D)
 			var pos := m.global_position
 			var rot := m.global_rotation
@@ -63,8 +64,8 @@ func _toggle_all() -> void:
 			f.linear_velocity = vel
 			f.angular_velocity = 0.0
 			f.sleeping = false
-
-	is_frozen = not is_frozen
+			%AudioStreamPlayer2D2.stream=sound_off
+			%AudioStreamPlayer2D2.play()
 
 
 func _exit_tree() -> void:
@@ -75,3 +76,7 @@ func _exit_tree() -> void:
 			f.queue_free()
 		if is_instance_valid(m) and not m.is_inside_tree():
 			m.queue_free()
+
+
+func _on_box_unlocked() -> void:
+	pass
