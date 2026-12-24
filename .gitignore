@@ -16,7 +16,9 @@ export_credentials.cfg
 data_*/
 mono_crash.*.json
 
-# Uncomment if you put exported games inside the project folder
+# Exported game builds
+*.exe
+*.pck
 # build/
 # exports/
 

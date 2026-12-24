@@ -1,0 +1,888 @@
+[gd_scene format=4 uid="uid://cjblpbvgx2yqg"]
+
+[ext_resource type="Texture2D" uid="uid://338sasfafv8k" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png" id="2_3mhv4"]
+[ext_resource type="PackedScene" uid="uid://bv85rpsxpgnpy" path="res://Scene/player.tscn" id="2_dilhk"]
+[ext_resource type="Script" uid="uid://bnilj84omgjda" path="res://Scripts/Level1/level_1_ambiance.gd" id="3_amb"]
+[ext_resource type="Texture2D" uid="uid://dv1vkd0singl4" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/Castle.png" id="8_castle"]
+[ext_resource type="Texture2D" uid="uid://bnk2d10es44cf" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/Tower.png" id="9_tower"]
+[ext_resource type="Texture2D" uid="uid://5obq12pywmp1" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/House1.png" id="10_h1"]
+[ext_resource type="Texture2D" uid="uid://buthooba8udbk" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/House2.png" id="11_h2"]
+[ext_resource type="Texture2D" uid="uid://o0p135gufff1" path="res://asserts/Tiny Swords (Free Pack)/Buildings/Blue Buildings/House3.png" id="12_h3"]
+[ext_resource type="Texture2D" uid="uid://dbrt7n6q6ru1x" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree1.png" id="13_t1"]
+[ext_resource type="Texture2D" uid="uid://xgoyt8fegf8s" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree2.png" id="14_t2"]
+[ext_resource type="Texture2D" uid="uid://ddi2jujrhcg4h" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree3.png" id="15_t3"]
+[ext_resource type="Texture2D" uid="uid://cqbvcwppkna2n" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree4.png" id="16_t4"]
+[ext_resource type="Texture2D" uid="uid://bkp53ymdlo1xb" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe1.png" id="17_b1"]
+[ext_resource type="Texture2D" uid="uid://brp14v3ut1i3u" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe2.png" id="18_b2"]
+[ext_resource type="Texture2D" uid="uid://kn8e5ld6w3fs" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks/Rock1.png" id="19_r1"]
+[ext_resource type="Texture2D" uid="uid://cw7uhggcash7o" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks/Rock2.png" id="20_r2"]
+[ext_resource type="Script" uid="uid://be1jkty7ykyeo" path="res://Scripts/boxes.gd" id="20_uclwg"]
+[ext_resource type="PackedScene" uid="uid://ddoq05nx83vdp" path="res://Scene/frozen.tscn" id="20_w38ni"]
+[ext_resource type="Texture2D" uid="uid://c6070ujeu8bf2" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks/Rock3.png" id="21_r3"]
+[ext_resource type="Texture2D" uid="uid://c1wdiogav23pq" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 1.png" id="22_g1"]
+[ext_resource type="Texture2D" uid="uid://hn55xth3s2f3" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Resources/Meat/Sheep/Sheep_Idle.png" id="23_sheep"]
+
+[sub_resource type="Gradient" id="Gradient_sky"]
+offsets = PackedFloat32Array(0, 0.35, 0.72, 1)
+colors = PackedColorArray(0.18, 0.44, 0.74, 1, 0.41, 0.7, 0.89, 1, 0.8, 0.91, 0.96, 1, 0.98, 0.91, 0.74, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sky"]
+gradient = SubResource("Gradient_sky")
+width = 16
+height = 256
+fill_from = Vector2(0.5, 0)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="Gradient" id="Gradient_sun_outer"]
+offsets = PackedFloat32Array(0, 0.35, 1)
+colors = PackedColorArray(1, 0.96, 0.76, 0.65, 1, 0.92, 0.62, 0.22, 1, 0.88, 0.55, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sun_outer"]
+gradient = SubResource("Gradient_sun_outer")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_sun_core"]
+offsets = PackedFloat32Array(0, 0.75, 1)
+colors = PackedColorArray(1, 0.99, 0.9, 1, 1, 0.94, 0.72, 0.95, 1, 0.9, 0.6, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sun_core"]
+gradient = SubResource("Gradient_sun_core")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="AtlasTexture" id="AT_t1_0"]
+atlas = ExtResource("13_t1")
+region = Rect2(0, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t1_1"]
+atlas = ExtResource("13_t1")
+region = Rect2(192, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t1_2"]
+atlas = ExtResource("13_t1")
+region = Rect2(384, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t1_3"]
+atlas = ExtResource("13_t1")
+region = Rect2(576, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t1_4"]
+atlas = ExtResource("13_t1")
+region = Rect2(768, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t1_5"]
+atlas = ExtResource("13_t1")
+region = Rect2(960, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t1_6"]
+atlas = ExtResource("13_t1")
+region = Rect2(1152, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t1_7"]
+atlas = ExtResource("13_t1")
+region = Rect2(1344, 0, 192, 256)
+
+[sub_resource type="SpriteFrames" id="SF_t1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_t1_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t1_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t1_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t1_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t1_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t1_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t1_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t1_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="AtlasTexture" id="AT_t3_0"]
+atlas = ExtResource("15_t3")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t3_1"]
+atlas = ExtResource("15_t3")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t3_2"]
+atlas = ExtResource("15_t3")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t3_3"]
+atlas = ExtResource("15_t3")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t3_4"]
+atlas = ExtResource("15_t3")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t3_5"]
+atlas = ExtResource("15_t3")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t3_6"]
+atlas = ExtResource("15_t3")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t3_7"]
+atlas = ExtResource("15_t3")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SF_t3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_t3_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t3_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t3_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t3_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t3_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t3_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t3_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t3_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.5
+}]
+
+[sub_resource type="AtlasTexture" id="AT_t2_0"]
+atlas = ExtResource("14_t2")
+region = Rect2(0, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t2_1"]
+atlas = ExtResource("14_t2")
+region = Rect2(192, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t2_2"]
+atlas = ExtResource("14_t2")
+region = Rect2(384, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t2_3"]
+atlas = ExtResource("14_t2")
+region = Rect2(576, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t2_4"]
+atlas = ExtResource("14_t2")
+region = Rect2(768, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t2_5"]
+atlas = ExtResource("14_t2")
+region = Rect2(960, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t2_6"]
+atlas = ExtResource("14_t2")
+region = Rect2(1152, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AT_t2_7"]
+atlas = ExtResource("14_t2")
+region = Rect2(1344, 0, 192, 256)
+
+[sub_resource type="SpriteFrames" id="SF_t2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_t2_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t2_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t2_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t2_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t2_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t2_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t2_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t2_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.5
+}]
+
+[sub_resource type="AtlasTexture" id="AT_t4_0"]
+atlas = ExtResource("16_t4")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t4_1"]
+atlas = ExtResource("16_t4")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t4_2"]
+atlas = ExtResource("16_t4")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t4_3"]
+atlas = ExtResource("16_t4")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t4_4"]
+atlas = ExtResource("16_t4")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t4_5"]
+atlas = ExtResource("16_t4")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t4_6"]
+atlas = ExtResource("16_t4")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AT_t4_7"]
+atlas = ExtResource("16_t4")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SF_t4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_t4_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t4_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t4_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t4_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t4_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t4_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t4_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_t4_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AT_b1_0"]
+atlas = ExtResource("17_b1")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b1_1"]
+atlas = ExtResource("17_b1")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b1_2"]
+atlas = ExtResource("17_b1")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b1_3"]
+atlas = ExtResource("17_b1")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b1_4"]
+atlas = ExtResource("17_b1")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b1_5"]
+atlas = ExtResource("17_b1")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b1_6"]
+atlas = ExtResource("17_b1")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b1_7"]
+atlas = ExtResource("17_b1")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SF_b1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_b1_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b1_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b1_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b1_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b1_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b1_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b1_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b1_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="AtlasTexture" id="AT_b2_0"]
+atlas = ExtResource("18_b2")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b2_1"]
+atlas = ExtResource("18_b2")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b2_2"]
+atlas = ExtResource("18_b2")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b2_3"]
+atlas = ExtResource("18_b2")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b2_4"]
+atlas = ExtResource("18_b2")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b2_5"]
+atlas = ExtResource("18_b2")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b2_6"]
+atlas = ExtResource("18_b2")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_b2_7"]
+atlas = ExtResource("18_b2")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SF_b2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_b2_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b2_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b2_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b2_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b2_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b2_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b2_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_b2_7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.5
+}]
+
+[sub_resource type="AtlasTexture" id="AT_sheep_0"]
+atlas = ExtResource("23_sheep")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_sheep_1"]
+atlas = ExtResource("23_sheep")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_sheep_2"]
+atlas = ExtResource("23_sheep")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_sheep_3"]
+atlas = ExtResource("23_sheep")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_sheep_4"]
+atlas = ExtResource("23_sheep")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AT_sheep_5"]
+atlas = ExtResource("23_sheep")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SF_sheep"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_sheep_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_sheep_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_sheep_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_sheep_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_sheep_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_sheep_5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_mote"]
+offsets = PackedFloat32Array(0, 0.35, 1)
+colors = PackedColorArray(1, 0.96, 0.72, 0, 1, 0.96, 0.72, 0.85, 1, 0.96, 0.72, 0)
+
+[sub_resource type="GradientTexture2D" id="GT_mote"]
+gradient = SubResource("Gradient_mote")
+width = 16
+height = 16
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1rr3k"]
+texture = ExtResource("2_3mhv4")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-22.676044, -21.036816, 32, -23.222462, 32, 22.129631, -20.490402, 21.036812)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -23.222462, 32, 22.129631, -32, 21.583221, -32, -23.768871)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -22.129639, 24.315277, -21.58323, 24.315277, 20.490402, -32, 24.861687)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -23.222462, 32, 22.129631, -32, 21.583221, -32, -23.768871)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -22.129639, 32, -22.129639, 32, 23.768867, -32, 24.861687)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -22.129639, 24.315277, -21.58323, 24.315277, 20.490402, -32, 24.861687)
+8:3/0 = 0
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(4.0980835, -2.4588547, 32, -32, 32, 32, -32, 32)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, -0.273201, -0.27320862, 32, 32, -32, 32)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:4/0 = 0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:5/0 = 0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:5/0 = 0
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:5/0 = 0
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+8:5/0 = 0
+8:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSet" id="TileSet_hsj5a"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/2 = SubResource("TileSetAtlasSource_1rr3k")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w38ni"]
+size = Vector2(64, 1600)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uclwg"]
+size = Vector2(2600, 64)
+
+[node name="Level1" type="Node2D" unique_id=838012918]
+script = ExtResource("3_amb")
+
+[node name="Timer" type="Timer" parent="." unique_id=1963428405]
+wait_time = 2.0
+autostart = true
+
+[node name="WarmTint" type="CanvasModulate" parent="." unique_id=1702223393]
+color = Color(1, 0.985, 0.955, 1)
+
+[node name="Sky" type="Node2D" parent="." unique_id=1755311198]
+z_index = -100
+
+[node name="SkyGradient" type="Sprite2D" parent="Sky" unique_id=1438693147]
+scale = Vector2(280, 11)
+texture = SubResource("GradientTexture2D_sky")
+
+[node name="SunHaloOuter" type="Sprite2D" parent="Sky" unique_id=1187187652]
+position = Vector2(520, -340)
+scale = Vector2(2.6, 2.6)
+texture = SubResource("GradientTexture2D_sun_outer")
+
+[node name="SunCore" type="Sprite2D" parent="Sky" unique_id=1909032087]
+position = Vector2(520, -340)
+scale = Vector2(1.5, 1.5)
+texture = SubResource("GradientTexture2D_sun_core")
+
+[node name="Mountains" type="Node2D" parent="." unique_id=1550011945]
+z_index = -50
+
+[node name="FarPeaks" type="Polygon2D" parent="Mountains" unique_id=1902030145]
+color = Color(0.42, 0.62, 0.78, 0.58)
+polygon = PackedVector2Array(-1800, 750, -1550, 210, -1260, 30, -960, 190, -680, -40, -390, 170, -110, 10, 210, 220, 490, -10, 810, 180, 1090, 20, 1380, 210, 1800, 750)
+
+[node name="MidHills" type="Polygon2D" parent="Mountains" unique_id=765290495]
+color = Color(0.32, 0.56, 0.58, 0.78)
+polygon = PackedVector2Array(-1800, 750, -1420, 310, -1110, 220, -820, 340, -510, 190, -190, 320, 150, 160, 460, 300, 760, 180, 1080, 280, 1460, 210, 1800, 750)
+
+[node name="NearMeadows" type="Polygon2D" parent="Mountains" unique_id=1442692506]
+color = Color(0.28, 0.52, 0.41, 0.88)
+polygon = PackedVector2Array(-1800, 750, -1350, 390, -960, 340, -610, 410, -290, 320, 40, 395, 360, 305, 690, 380, 1030, 325, 1380, 385, 1800, 750)
+
+[node name="BackgroundDecor" type="Node2D" parent="." unique_id=616740641]
+z_index = -10
+
+[node name="Castle" type="Sprite2D" parent="BackgroundDecor" unique_id=989270496]
+position = Vector2(280, 360)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("8_castle")
+
+[node name="LeftTower" type="Sprite2D" parent="BackgroundDecor" unique_id=67042789]
+position = Vector2(-990, 285.1)
+scale = Vector2(1.15, 1.15)
+texture = ExtResource("9_tower")
+
+[node name="RightTower" type="Sprite2D" parent="BackgroundDecor" unique_id=822181047]
+position = Vector2(1040, 221.1)
+scale = Vector2(1.15, 1.15)
+texture = ExtResource("9_tower")
+
+[node name="House1" type="Sprite2D" parent="BackgroundDecor" unique_id=111823542]
+position = Vector2(-460, 448.6)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("10_h1")
+
+[node name="House2" type="Sprite2D" parent="BackgroundDecor" unique_id=610718253]
+position = Vector2(565, 444)
+texture = ExtResource("11_h2")
+
+[node name="House3" type="Sprite2D" parent="BackgroundDecor" unique_id=629319247]
+position = Vector2(755, 390.4)
+scale = Vector2(0.95, 0.95)
+texture = ExtResource("12_h3")
+
+[node name="TreeL1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1647713852]
+position = Vector2(-780, 337.2)
+scale = Vector2(1.15, 1.15)
+sprite_frames = SubResource("SF_t1")
+autoplay = "default"
+speed_scale = 0.9
+
+[node name="TreeL2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1787272657]
+position = Vector2(-685, 387.6)
+scale = Vector2(1.05, 1.05)
+sprite_frames = SubResource("SF_t3")
+autoplay = "default"
+speed_scale = 1.05
+flip_h = true
+
+[node name="TreeL3" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=557471213]
+position = Vector2(-1090, 277.4)
+scale = Vector2(1.05, 1.05)
+sprite_frames = SubResource("SF_t2")
+autoplay = "default"
+speed_scale = 0.85
+
+[node name="TreeCL" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1522129640]
+position = Vector2(-340, 395.2)
+scale = Vector2(0.95, 0.95)
+sprite_frames = SubResource("SF_t4")
+autoplay = "default"
+speed_scale = 1.1
+
+[node name="TreeC1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=956278611]
+position = Vector2(70, 441.6)
+scale = Vector2(1.2, 1.2)
+sprite_frames = SubResource("SF_t3")
+autoplay = "default"
+speed_scale = 0.92
+
+[node name="TreeC2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1508602875]
+position = Vector2(485, 391)
+scale = Vector2(1.18, 1.18)
+sprite_frames = SubResource("SF_t2")
+autoplay = "default"
+flip_h = true
+
+[node name="TreeR1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1484418869]
+position = Vector2(890, 283.8)
+scale = Vector2(1.05, 1.05)
+sprite_frames = SubResource("SF_t1")
+autoplay = "default"
+speed_scale = 0.95
+flip_h = true
+
+[node name="TreeR2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=28783646]
+position = Vector2(960, 331.7)
+scale = Vector2(0.9, 0.9)
+sprite_frames = SubResource("SF_t3")
+autoplay = "default"
+speed_scale = 1.08
+
+[node name="Bush1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1340697722]
+position = Vector2(-565, 508)
+sprite_frames = SubResource("SF_b1")
+autoplay = "default"
+
+[node name="Bush2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1868748055]
+position = Vector2(-215, 447.7)
+scale = Vector2(0.9, 0.9)
+sprite_frames = SubResource("SF_b2")
+autoplay = "default"
+flip_h = true
+
+[node name="Bush3" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=646587894]
+position = Vector2(-20, 509.5)
+scale = Vector2(0.85, 0.85)
+sprite_frames = SubResource("SF_b1")
+autoplay = "default"
+flip_h = true
+
+[node name="Bush4" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1478495693]
+position = Vector2(435, 511)
+sprite_frames = SubResource("SF_b2")
+autoplay = "default"
+
+[node name="Bush5" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=1975950128]
+position = Vector2(920, 381)
+scale = Vector2(0.9, 0.9)
+sprite_frames = SubResource("SF_b1")
+autoplay = "default"
+
+[node name="Bush6" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=569045532]
+position = Vector2(-900, 384.1)
+scale = Vector2(0.85, 0.85)
+sprite_frames = SubResource("SF_b2")
+autoplay = "default"
+
+[node name="Gold1" type="Sprite2D" parent="BackgroundDecor" unique_id=1722427497]
+position = Vector2(1095, 317)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("22_g1")
+
+[node name="Gold2" type="Sprite2D" parent="BackgroundDecor" unique_id=1651378069]
+position = Vector2(-725, 446)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("22_g1")
+flip_h = true
+
+[node name="Rock1" type="Sprite2D" parent="BackgroundDecor" unique_id=1343062885]
+position = Vector2(-600, 502)
+texture = ExtResource("19_r1")
+
+[node name="Rock2" type="Sprite2D" parent="BackgroundDecor" unique_id=1223087064]
+position = Vector2(395, 502.7)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("20_r2")
+
+[node name="Rock3" type="Sprite2D" parent="BackgroundDecor" unique_id=561015036]
+position = Vector2(525, 504)
+texture = ExtResource("21_r3")
+
+[node name="Sheep1" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=2031413496]
+position = Vector2(-280, 440.2)
+scale = Vector2(0.92, 0.92)
+sprite_frames = SubResource("SF_sheep")
+autoplay = "default"
+speed_scale = 0.85
+
+[node name="Sheep2" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=2033746787]
+position = Vector2(150, 504.8)
+scale = Vector2(0.88, 0.88)
+sprite_frames = SubResource("SF_sheep")
+autoplay = "default"
+speed_scale = 1.05
+flip_h = true
+
+[node name="Sheep3" type="AnimatedSprite2D" parent="BackgroundDecor" unique_id=254765152]
+position = Vector2(680, 440.8)
+scale = Vector2(0.88, 0.88)
+sprite_frames = SubResource("SF_sheep")
+autoplay = "default"
+speed_scale = 0.9
+
+[node name="Player" parent="." unique_id=1576100322 instance=ExtResource("2_dilhk")]
+z_index = 2
+position = Vector2(-429, 418)
+
+[node name="ForegroundDecor" type="Node2D" parent="." unique_id=2130326264]
+z_index = 5
+
+[node name="FgBushL" type="AnimatedSprite2D" parent="ForegroundDecor" unique_id=1385483503]
+modulate = Color(0.85, 0.94, 0.88, 1)
+position = Vector2(-1040, 384.5)
+scale = Vector2(1.15, 1.15)
+sprite_frames = SubResource("SF_b1")
+autoplay = "default"
+
+[node name="FgRockR" type="Sprite2D" parent="ForegroundDecor" unique_id=2085470738]
+modulate = Color(0.88, 0.92, 0.9, 1)
+position = Vector2(990, 311.6)
+scale = Vector2(1.15, 1.15)
+texture = ExtResource("19_r1")
+
+[node name="SunMotes" type="CPUParticles2D" parent="." unique_id=939485825]
+z_index = 10
+position = Vector2(0, 60)
+amount = 38
+texture = SubResource("GT_mote")
+lifetime = 9.0
+preprocess = 6.0
+emission_shape = 3
+emission_rect_extents = Vector2(1150, 500)
+direction = Vector2(0.6, -0.4)
+gravity = Vector2(0, -6)
+initial_velocity_min = 8.0
+initial_velocity_max = 24.0
+scale_amount_min = 0.45
+scale_amount_max = 1.05
+
+[node name="Boundary" type="Node" parent="." unique_id=436696172]
+
+[node name="Camera2D" type="Camera2D" parent="Boundary" unique_id=1219216739]
+zoom = Vector2(0.5, 0.5)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Boundary" unique_id=1715259007]
+tile_map_data = PackedByteArray("AADu/wYAAgAGAAMAAADu/wcAAgAGAAQAAADu/wgAAgAGAAQAAADu/wkAAgAFAAQAAADu/woAAgAFAAQAAADv/wYAAgAGAAMAAADv/wcAAgAGAAQAAADv/wgAAgAGAAQAAADv/wkAAgAGAAQAAADv/woAAgAGAAQAAADw/wYAAgAGAAMAAADw/wcAAgAGAAQAAADw/wgAAgAGAAQAAADw/wkAAgAGAAQAAADw/woAAgAGAAQAAADx/wYAAgAGAAMAAADx/wcAAgAGAAQAAADx/wgAAgAGAAQAAADx/wkAAgAGAAQAAADx/woAAgAGAAQAAADy/wYAAgAHAAMAAADy/wcAAgAHAAQAAADy/wgAAgAGAAQAAADy/wkAAgAGAAQAAADy/woAAgAGAAQAAADz/wcAAgAGAAMAAADz/wgAAgAGAAQAAADz/wkAAgAGAAQAAADz/woAAgAGAAQAAAD0/wcAAgAGAAMAAAD0/wgAAgAGAAQAAAD0/wkAAgAGAAQAAAD0/woAAgAGAAQAAAD1/wcAAgAHAAMAAAD1/wgAAgAHAAQAAAD1/wkAAgAGAAQAAAD1/woAAgAGAAQAAAD2/wgAAgAGAAMAAAD2/wkAAgAGAAQAAAD2/woAAgAGAAQAAAD3/wgAAgAGAAMAAAD3/wkAAgAGAAQAAAD3/woAAgAGAAQAAAD4/wgAAgAGAAMAAAD4/wkAAgAGAAQAAAD4/woAAgAGAAQAAAD5/wgAAgAGAAMAAAD5/wkAAgAGAAQAAAD5/woAAgAGAAQAAAD6/wcAAgAAAAMAAAD6/wgAAgAGAAMAAAD6/wkAAgAGAAQAAAD6/woAAgAGAAQAAAD7/wcAAgABAAMAAAD7/wgAAgAGAAMAAAD7/wkAAgAGAAQAAAD7/woAAgAGAAQAAAD8/wcAAgABAAMAAAD8/wgAAgAGAAMAAAD8/wkAAgAGAAQAAAD8/woAAgAGAAQAAAD9/wcAAgABAAMAAAD9/wgAAgAGAAMAAAD9/wkAAgAGAAQAAAD9/woAAgAGAAQAAAD+/wcAAgACAAMAAAD+/wgAAgACAAMAAAD+/wkAAgAGAAQAAAD+/woAAgAGAAQAAAD//wkAAgAGAAQAAAD//woAAgAGAAQAAAAAAAkAAgAGAAQAAAAAAAoAAgAGAAQAAAABAAkAAgAGAAQAAAABAAoAAgAGAAQAAAACAAkAAgAGAAQAAAACAAoAAgAGAAQAAAADAAkAAgAGAAQAAAADAAoAAgAGAAQAAAAEAAkAAgAGAAQAAAAEAAoAAgAGAAQAAAAFAAkAAgAGAAQAAAAFAAoAAgAGAAQAAAAGAAgAAgAGAAMAAAAGAAkAAgAGAAQAAAAGAAoAAgAGAAQAAAAHAAgAAgAGAAMAAAAHAAkAAgAGAAQAAAAHAAoAAgAGAAQAAAAIAAgAAgAGAAMAAAAIAAkAAgAGAAQAAAAIAAoAAgAGAAQAAAAJAAgAAgAGAAMAAAAJAAkAAgAGAAQAAAAJAAoAAgAGAAQAAAAKAAcAAgAFAAMAAAAKAAgAAgAFAAQAAAAKAAkAAgAGAAQAAAAKAAoAAgAGAAQAAAALAAcAAgAGAAMAAAALAAgAAgAGAAQAAAALAAkAAgAGAAQAAAALAAoAAgAGAAQAAAAMAAcAAgAGAAMAAAAMAAgAAgAGAAQAAAAMAAkAAgAGAAQAAAAMAAoAAgAGAAQAAAANAAYAAgAFAAMAAAANAAcAAgAFAAQAAAANAAgAAgAGAAQAAAANAAkAAgAGAAQAAAANAAoAAgAGAAQAAAAOAAYAAgAGAAMAAAAOAAcAAgAGAAQAAAAOAAgAAgAGAAQAAAAOAAkAAgAGAAQAAAAOAAoAAgAGAAQAAAAPAAUAAgAFAAMAAAAPAAYAAgAFAAQAAAAPAAcAAgAGAAQAAAAPAAgAAgAGAAQAAAAPAAkAAgAGAAQAAAAPAAoAAgAGAAQAAAAQAAUAAgAGAAMAAAAQAAYAAgAGAAQAAAAQAAcAAgAGAAQAAAAQAAgAAgAGAAQAAAAQAAkAAgAGAAQAAAAQAAoAAgAGAAQAAAARAAUAAgAGAAMAAAARAAYAAgAGAAQAAAARAAcAAgAGAAQAAAARAAgAAgAGAAQAAAARAAkAAgAHAAQAAAARAAoAAgAHAAQAAAAFAAgAAgABAAMAAAAEAAgAAgAAAAMAAAA=")
+tile_set = SubResource("TileSet_hsj5a")
+
+[node name="WorldBounds" type="StaticBody2D" parent="Boundary" unique_id=1356769479]
+
+[node name="LeftWall" type="CollisionShape2D" parent="Boundary/WorldBounds" unique_id=2144939768]
+position = Vector2(-1184, 0)
+shape = SubResource("RectangleShape2D_w38ni")
+
+[node name="RightWall" type="CollisionShape2D" parent="Boundary/WorldBounds" unique_id=648644780]
+position = Vector2(1184, 0)
+shape = SubResource("RectangleShape2D_w38ni")
+
+[node name="Ceiling" type="CollisionShape2D" parent="Boundary/WorldBounds" unique_id=12142676]
+position = Vector2(0, -680)
+shape = SubResource("RectangleShape2D_uclwg")
+
+[node name="Boxes" type="Node" parent="." unique_id=1565133903]
+script = ExtResource("20_uclwg")
+
+[node name="box" parent="Boxes" unique_id=233572928 instance=ExtResource("20_w38ni")]
+position = Vector2(-951, 310)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

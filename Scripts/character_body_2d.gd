@@ -49,8 +49,9 @@ func _physics_process(delta: float) -> void:
 	# Save velocity BEFORE move_and_slide(), because sliding zeroes velocity into walls.
 	var pre_slide_velocity := velocity
 
-	move_and_slide()
-	_push_rigid_bodies(pre_slide_velocity)
+	#move_and_slide()
+	#_push_rigid_bodies(pre_slide_velocity)
+	move_and_collide(get_global_mouse_position()-global_position)
 
 
 

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://ddoq05nx83vdp"]
+
+[ext_resource type="Script" uid="uid://vyx5yfjiccce" path="res://Scripts/frozen.gd" id="1_4ecci"]
+[ext_resource type="Texture2D" uid="uid://dnk0qovwhunpn" path="res://asserts/Boxes/box_disabled.png" id="1_qeaag"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mqhyp"]
+size = Vector2(135.5, 43.999996)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h8aii"]
+size = Vector2(143, 52)
+
+[sub_resource type="SystemFont" id="SystemFont_68012"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4ecci"]
+font = SubResource("SystemFont_68012")
+font_size = 28
+font_color = Color(1, 0, 0, 1)
+
+[node name="box" type="RigidBody2D" unique_id=233572928]
+collision_layer = 4
+collision_mask = 5
+script = ExtResource("1_4ecci")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=957739724]
+position = Vector2(3.25, 2.9999998)
+scale = Vector2(1, 1.0000001)
+shape = SubResource("RectangleShape2D_mqhyp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=922305758]
+position = Vector2(3.25, 3)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_qeaag")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=414251779]
+root_node = NodePath("../..")
+
+[node name="PlayerBlocker" type="StaticBody2D" parent="." unique_id=1613568530]
+collision_layer = 8
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerBlocker" unique_id=1821366252]
+position = Vector2(3.25, 2.9999998)
+scale = Vector2(1, 1.0000001)
+shape = SubResource("RectangleShape2D_mqhyp")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=873135726]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=455826369]
+position = Vector2(3.5, 3)
+shape = SubResource("RectangleShape2D_h8aii")
+
+[node name="Label" type="Label" parent="." unique_id=1618313533]
+visible = false
+offset_left = -14.0
+offset_top = -74.0
+offset_right = 26.0
+offset_bottom = -35.0
+text = "[E]"
+label_settings = SubResource("LabelSettings_4ecci")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

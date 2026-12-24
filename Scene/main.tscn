@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://i1cs3nqhiibw"]
 
 [ext_resource type="Script" uid="uid://ce1ll0vlwmw0c" path="res://Scripts/main.gd" id="1_2wwxx"]
-[ext_resource type="PackedScene" uid="uid://bytgqy4w6rvmx" path="res://Scene/player.tscn" id="1_sblpm"]
+[ext_resource type="PackedScene" uid="uid://bytgqy4w6rvmx" path="res://Scene/movable.tscn" id="1_sblpm"]
+[ext_resource type="PackedScene" uid="uid://ddoq05nx83vdp" path="res://Scene/frozen.tscn" id="3_2wwxx"]
 [ext_resource type="PackedScene" uid="uid://fbtjaj5tv8yg" path="res://Scene/platform.tscn" id="4_2wwxx"]
 
 [sub_resource type="Curve2D" id="Curve2D_h8aii"]
@@ -10,32 +11,37 @@ _data = {
 }
 point_count = 2
 
+[sub_resource type="LabelSettings" id="LabelSettings_h8aii"]
+font_size = 96
+
 [node name="Main" type="Node2D" unique_id=184805622]
 script = ExtResource("1_2wwxx")
 
 [node name="Player" parent="." unique_id=1702155292 instance=ExtResource("1_sblpm")]
 
+[node name="Frozen" parent="." unique_id=233572928 instance=ExtResource("3_2wwxx")]
+
 [node name="Platform" parent="." unique_id=236039048 instance=ExtResource("4_2wwxx")]
-position = Vector2(1003.00006, -451)
+position = Vector2(1064.0001, -529)
 scale = Vector2(7.68, 1)
 
 [node name="box" type="Node" parent="." unique_id=173966437]
 
 [node name="Platform" parent="box" unique_id=955490055 instance=ExtResource("4_2wwxx")]
-position = Vector2(-38, 662)
+position = Vector2(788, 158)
 scale = Vector2(39.52, 1)
 
 [node name="Platform4" parent="box" unique_id=187510484 instance=ExtResource("4_2wwxx")]
-position = Vector2(-38, -726)
-scale = Vector2(39.52, 1)
+position = Vector2(223, -241)
+scale = Vector2(40.478867, 1)
 
 [node name="Platform2" parent="box" unique_id=1407453295 instance=ExtResource("4_2wwxx")]
-position = Vector2(-1275, -10)
+position = Vector2(-694, 1248)
 rotation = -1.5707964
 scale = Vector2(22.000002, 1)
 
 [node name="Platform3" parent="box" unique_id=1704872286 instance=ExtResource("4_2wwxx")]
-position = Vector2(1244, -10)
+position = Vector2(-1030, 702)
 rotation = -1.5707964
 scale = Vector2(22.000002, 1)
 
@@ -53,5 +59,14 @@ progress = 660.7902
 [node name="Timer" type="Timer" parent="." unique_id=1406483035]
 wait_time = 0.05
 autostart = true
+
+[node name="Label" type="Label" parent="." unique_id=443268690]
+offset_left = 970.0
+offset_top = -394.0
+offset_right = 1195.0
+offset_bottom = -262.0
+text = "hi lol"
+label_settings = SubResource("LabelSettings_h8aii")
+horizontal_alignment = 2
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
