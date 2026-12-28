@@ -4,7 +4,7 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -450.0
 @onready var animation: AnimatedSprite2D = $AnimatedSprite2D
-
+@onready var pos=global_position
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -37,7 +37,25 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 
+	for i in get_slide_collision_count():
+		var collision := get_slide_collision(i)
+		var collider := collision.get_collider()
+		if collider is TileMapLayer:
+			var tilemap := collider as TileMapLayer
+			var hit_pos := collision.get_position() - collision.get_normal() * 2.0
+			var cell := tilemap.local_to_map(tilemap.to_local(hit_pos))
+			var tile_data := tilemap.get_cell_tile_data(cell)
+			if tile_data != null and tilemap.tile_set != null and tilemap.tile_set.get_custom_data_layer_by_name("is_spike") != -1:
+				if tile_data.get_custom_data("is_spike"):
+					$AudioStreamPlayer2D2.play()
+					die()
+					return
+
+func die():
+	velocity = Vector2.ZERO
+	global_position=pos
+
+
 func _on_area_2d_body_entered(body: Node2D) -> void:
-	global_position.x=-500
-	global_position.y=0
 	$AudioStreamPlayer2D2.play()
+	die()

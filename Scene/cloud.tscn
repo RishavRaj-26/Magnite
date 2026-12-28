@@ -1,12 +1,10 @@
 [gd_scene format=3 uid="uid://bxtsenaemt0cq"]
 
-[ext_resource type="Texture2D" uid="uid://cqnu76lpnyk00" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_01.png" id="1_0q1ti"]
+[ext_resource type="Texture2D" uid="uid://c00jst61s2ro2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Leaves.png" id="1_0q1ti"]
 [ext_resource type="Script" uid="uid://bq3s2n30adpsd" path="res://Scripts/Level/cloud-child.gd" id="2_uik2d"]
 
 [node name="Cloud" type="Sprite2D" unique_id=2008272731]
-modulate = Color(1, 0.99, 0.96, 0.92)
-scale = Vector2(0.9, 0.9)
+modulate = Color(0.92, 1, 0.85, 0.28)
+scale = Vector2(0.85, 0.85)
 texture = ExtResource("1_0q1ti")
-region_enabled = true
-region_rect = Rect2(34, 38, 504, 130)
 script = ExtResource("2_uik2d")

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://fbtjaj5tv8yg"]
 
-[sub_resource type="DrawableTexture2D" id="DrawableTexture2D_h8aii"]
+[ext_resource type="Texture2D" uid="uid://cys6r7iesbfkn" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Platfromer/World_Tree_Roots_2D_Platformer_Tileset_Platformer - Brick 01.png" id="1_brick"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0rg8a"]
 size = Vector2(64, 64)
@@ -8,7 +8,8 @@ size = Vector2(64, 64)
 [node name="Platform" type="StaticBody2D" unique_id=236039048]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=481034968]
-texture = SubResource("DrawableTexture2D_h8aii")
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_brick")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=568417898]
 shape = SubResource("RectangleShape2D_0rg8a")

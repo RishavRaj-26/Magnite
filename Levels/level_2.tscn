@@ -1,153 +1,76 @@
 [gd_scene format=4 uid="uid://cxfyurfu86cyc"]
 
 [ext_resource type="Script" uid="uid://bnilj84omgjda" path="res://Scripts/Level/level_ambiance.gd" id="1_5yfph"]
+[ext_resource type="PackedScene" uid="uid://csucrlpwws60q" path="res://Levels/level_3.tscn" id="2_5yfph"]
 [ext_resource type="PackedScene" uid="uid://v7hqlajqy8bc" path="res://Levels/background.tscn" id="2_w6yvm"]
 [ext_resource type="PackedScene" uid="uid://bv85rpsxpgnpy" path="res://Scene/player.tscn" id="3_jcvcn"]
 [ext_resource type="AudioStream" uid="uid://b5mxll1ff1e4m" path="res://asserts/Sound/lava-death.mp3" id="4_0ttnk"]
 [ext_resource type="AudioStream" uid="uid://dxi4s6m2rwh0t" path="res://asserts/Sound/walk.mp3" id="5_v3vm6"]
-[ext_resource type="Texture2D" uid="uid://bkp53ymdlo1xb" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe1.png" id="6_16yl7"]
-[ext_resource type="Texture2D" uid="uid://kn8e5ld6w3fs" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks/Rock1.png" id="7_3slvs"]
-[ext_resource type="Texture2D" uid="uid://338sasfafv8k" path="res://asserts/Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png" id="8_cnrwi"]
 [ext_resource type="Script" uid="uid://be1jkty7ykyeo" path="res://Scripts/boxes.gd" id="9_knkse"]
 [ext_resource type="AudioStream" uid="uid://df3321f0yp0wo" path="res://asserts/Sound/power_on.mp3" id="10_7g2g1"]
 [ext_resource type="AudioStream" uid="uid://br6chjqf5nncj" path="res://asserts/Sound/power-off.mp3" id="11_fll1h"]
 [ext_resource type="AudioStream" uid="uid://cwld1ufo7i8q6" path="res://asserts/Sound/unlock.mp3" id="12_qy541"]
 [ext_resource type="PackedScene" uid="uid://ddoq05nx83vdp" path="res://Scene/frozen.tscn" id="13_45wy7"]
 [ext_resource type="AudioStream" uid="uid://cggxuw08qdhhr" path="res://asserts/Sound/lava-bubbling.mp3" id="14_ud3to"]
+[ext_resource type="Texture2D" uid="uid://dfv2x5ldbwujj" path="res://asserts/Terrain/world_tree_autotile.png" id="wt_auto"]
+[ext_resource type="Texture2D" uid="uid://bkbhdd7uik1ws" path="res://asserts/Terrain/world_tree_spike.png" id="wt_spike"]
+[ext_resource type="Texture2D" uid="uid://b64jsjrbud3d3" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Platfromer/World_Tree_Roots_2D_Platformer_Tileset_Platformer - Wooden Barrel.png" id="wt_barrel"]
+[ext_resource type="Texture2D" uid="uid://c8lvt4koevdnj" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 01.png" id="wt_bush1"]
+[ext_resource type="Texture2D" uid="uid://wxo4o640ic72" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 02.png" id="wt_bush2"]
+[ext_resource type="Texture2D" uid="uid://ckpoh78elesjm" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Locked Silver Treasure Box.png" id="wt_chest_sl"]
+[ext_resource type="Texture2D" uid="uid://ckxj1j4mx4igg" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Crystal.png" id="wt_crystal"]
+[ext_resource type="Texture2D" uid="uid://meuwq5g5lb2l" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fence 01.png" id="wt_fence1"]
+[ext_resource type="Texture2D" uid="uid://dmb55fdnqcvq7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fence 02.png" id="wt_fence2"]
+[ext_resource type="Texture2D" uid="uid://doblmaumc2va2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fireplace.png" id="wt_fire"]
+[ext_resource type="Texture2D" uid="uid://c00jst61s2ro2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Leaves.png" id="wt_leaves"]
+[ext_resource type="Texture2D" uid="uid://bh0ctbjsy0rcm" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Mushroom.png" id="wt_mush"]
+[ext_resource type="Texture2D" uid="uid://dvmsb6ne1fn56" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Plant 01.png" id="wt_plant1"]
+[ext_resource type="Texture2D" uid="uid://dvlegxrodr7t5" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Plant 02.png" id="wt_plant2"]
+[ext_resource type="Texture2D" uid="uid://q8nso0xdkg61" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Portal.png" id="wt_portal"]
+[ext_resource type="Texture2D" uid="uid://odllp35ti30s" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 01.png" id="wt_rock1"]
+[ext_resource type="Texture2D" uid="uid://dom4kxfmyv7fq" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 02.png" id="wt_rock2"]
+[ext_resource type="Texture2D" uid="uid://bvvhpr0mvve8b" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 03.png" id="wt_rock3"]
+[ext_resource type="Texture2D" uid="uid://pib7qo8unli7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Root.png" id="wt_root"]
+[ext_resource type="Texture2D" uid="uid://cb1vvh4egmg48" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 01.png" id="wt_sign_r"]
+[ext_resource type="Texture2D" uid="uid://wajxbmgas30i" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 04.png" id="wt_sign_sk"]
+[ext_resource type="Texture2D" uid="uid://ddscgp78hcei8" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Statue.png" id="wt_statue"]
+[ext_resource type="Texture2D" uid="uid://c5o6pp7rm1g70" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Stone 02.png" id="wt_stone2"]
+[ext_resource type="Texture2D" uid="uid://dfv2x5ldbwujj" path="res://asserts/Terrain/world_tree_autotile.png" id="wt_auto"]
+[ext_resource type="Texture2D" uid="uid://bkbhdd7uik1ws" path="res://asserts/Terrain/world_tree_spike.png" id="wt_spike"]
+[ext_resource type="Texture2D" uid="uid://b64jsjrbud3d3" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Platfromer/World_Tree_Roots_2D_Platformer_Tileset_Platformer - Wooden Barrel.png" id="wt_barrel"]
+[ext_resource type="Texture2D" uid="uid://c8lvt4koevdnj" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 01.png" id="wt_bush1"]
+[ext_resource type="Texture2D" uid="uid://wxo4o640ic72" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 02.png" id="wt_bush2"]
+[ext_resource type="Texture2D" uid="uid://ckpoh78elesjm" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Locked Silver Treasure Box.png" id="wt_chest_sl"]
+[ext_resource type="Texture2D" uid="uid://ckxj1j4mx4igg" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Crystal.png" id="wt_crystal"]
+[ext_resource type="Texture2D" uid="uid://meuwq5g5lb2l" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fence 01.png" id="wt_fence1"]
+[ext_resource type="Texture2D" uid="uid://dmb55fdnqcvq7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fence 02.png" id="wt_fence2"]
+[ext_resource type="Texture2D" uid="uid://doblmaumc2va2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fireplace.png" id="wt_fire"]
+[ext_resource type="Texture2D" uid="uid://c00jst61s2ro2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Leaves.png" id="wt_leaves"]
+[ext_resource type="Texture2D" uid="uid://bh0ctbjsy0rcm" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Mushroom.png" id="wt_mush"]
+[ext_resource type="Texture2D" uid="uid://dvmsb6ne1fn56" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Plant 01.png" id="wt_plant1"]
+[ext_resource type="Texture2D" uid="uid://dvlegxrodr7t5" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Plant 02.png" id="wt_plant2"]
+[ext_resource type="Texture2D" uid="uid://q8nso0xdkg61" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Portal.png" id="wt_portal"]
+[ext_resource type="Texture2D" uid="uid://odllp35ti30s" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 01.png" id="wt_rock1"]
+[ext_resource type="Texture2D" uid="uid://dom4kxfmyv7fq" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 02.png" id="wt_rock2"]
+[ext_resource type="Texture2D" uid="uid://bvvhpr0mvve8b" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 03.png" id="wt_rock3"]
+[ext_resource type="Texture2D" uid="uid://pib7qo8unli7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Root.png" id="wt_root"]
+[ext_resource type="Texture2D" uid="uid://cb1vvh4egmg48" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 01.png" id="wt_sign_r"]
+[ext_resource type="Texture2D" uid="uid://wajxbmgas30i" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 04.png" id="wt_sign_sk"]
+[ext_resource type="Texture2D" uid="uid://ddscgp78hcei8" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Statue.png" id="wt_statue"]
+[ext_resource type="Texture2D" uid="uid://c5o6pp7rm1g70" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Stone 02.png" id="wt_stone2"]
 
-[sub_resource type="AtlasTexture" id="AT_b1_0"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(0, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b1_1"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(128, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b1_2"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(256, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b1_3"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(384, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b1_4"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(512, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b1_5"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(640, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b1_6"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(768, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AT_b1_7"]
-atlas = ExtResource("6_16yl7")
-region = Rect2(896, 0, 128, 128)
-
-[sub_resource type="SpriteFrames" id="SF_b1"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AT_b1_0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b1_1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b1_2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b1_3")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b1_4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b1_5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b1_6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AT_b1_7")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 6.0
-}]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w38ni"]
-texture = ExtResource("8_cnrwi")
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_spike"]
+texture = ExtResource("wt_spike")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -14, 32, -14, 32, 32, -32, 32)
+0:0/0/custom_data_0 = true
 1:0/0 = 0
-2:0/0 = 0
-3:0/0 = 0
-5:0/0 = 0
-6:0/0 = 0
-7:0/0 = 0
-8:0/0 = 0
-0:1/0 = 0
-1:1/0 = 0
-2:1/0 = 0
-3:1/0 = 0
-5:1/0 = 0
-6:1/0 = 0
-7:1/0 = 0
-8:1/0 = 0
-0:2/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-3:2/0 = 0
-5:2/0 = 0
-6:2/0 = 0
-7:2/0 = 0
-8:2/0 = 0
-0:3/0 = 0
-1:3/0 = 0
-2:3/0 = 0
-3:3/0 = 0
-5:3/0 = 0
-5:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -26.500923, 32, -25.954514, 32, 32, -32, 32)
-6:3/0 = 0
-6:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-7:3/0 = 0
-7:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -26.500923, 32, -25.954514, 32, 32, -32, 32)
-8:3/0 = 0
-8:3/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-0:4/0 = 0
-0:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-3:4/0 = 0
-3:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-5:4/0 = 0
-5:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-6:4/0 = 0
-6:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-7:4/0 = 0
-7:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-8:4/0 = 0
-8:4/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-0:5/0 = 0
-0:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-3:5/0 = 0
-3:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-5:5/0 = 0
-5:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-6:5/0 = 0
-6:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-7:5/0 = 0
-7:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
-8:5/0 = 0
-8:5/0/modulate = Color(1.2392825, 0, 0.0014380891, 1)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -14, 32, -14, 32, 32, -32, 32)
+1:0/0/custom_data_0 = true
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1rr3k"]
-texture = ExtResource("8_cnrwi")
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_auto"]
+texture = ExtResource("wt_auto")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
@@ -157,14 +80,6 @@ texture_region_size = Vector2i(64, 64)
 2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:0/0 = 0
 3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-5:0/0 = 0
-5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-6:0/0 = 0
-6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-7:0/0 = 0
-7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-8:0/0 = 0
-8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 0:1/0 = 0
 0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 1:1/0 = 0
@@ -173,14 +88,6 @@ texture_region_size = Vector2i(64, 64)
 2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:1/0 = 0
 3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-5:1/0 = 0
-5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-6:1/0 = 0
-6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-7:1/0 = 0
-7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-8:1/0 = 0
-8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 0:2/0 = 0
 0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 1:2/0 = 0
@@ -189,60 +96,30 @@ texture_region_size = Vector2i(64, 64)
 2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:2/0 = 0
 3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-5:2/0 = 0
-5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-6:2/0 = 0
-6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-7:2/0 = 0
-7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-8:2/0 = 0
-8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 0:3/0 = 0
-0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-22.676044, -21.036816, 32, -23.222462, 32, 22.129631, -20.490402, 21.036812)
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 1:3/0 = 0
-1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -23.222462, 32, 22.129631, -32, 21.583221, -32, -23.768871)
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 2:3/0 = 0
-2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -22.129639, 24.315277, -21.58323, 24.315277, 20.490402, -32, 24.861687)
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:3/0 = 0
 3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-5:3/0 = 0
-5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -23.222462, 32, 22.129631, -32, 21.583221, -32, -23.768871)
-6:3/0 = 0
-6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -22.129639, 32, -22.129639, 32, 23.768867, -32, 24.861687)
-7:3/0 = 0
-7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -22.129639, 24.315277, -21.58323, 24.315277, 20.490402, -32, 24.861687)
-8:3/0 = 0
-8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 0:4/0 = 0
-0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(4.0980835, -2.4588547, 32, -32, 32, 32, -32, 32)
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:4/0 = 0
-3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, -0.273201, -0.27320862, 32, 32, -32, 32)
-5:4/0 = 0
-5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-6:4/0 = 0
-6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-7:4/0 = 0
-7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-8:4/0 = 0
-8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-0:5/0 = 0
-0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-3:5/0 = 0
-3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-5:5/0 = 0
-5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-6:5/0 = 0
-6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-7:5/0 = 0
-7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-8:5/0 = 0
-8:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 
 [sub_resource type="TileSet" id="TileSet_hsj5a"]
 tile_size = Vector2i(64, 64)
 physics_layer_0/collision_layer = 1
-sources/2 = SubResource("TileSetAtlasSource_1rr3k")
-sources/0 = SubResource("TileSetAtlasSource_w38ni")
+custom_data_layer_0/name = "is_spike"
+custom_data_layer_0/type = 1
+sources/0 = SubResource("TileSetAtlasSource_spike")
+sources/3 = SubResource("TileSetAtlasSource_auto")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w38ni"]
 size = Vector2(64, 1600)
@@ -280,19 +157,20 @@ font_size = 385
 
 [node name="Level2" type="Node2D" unique_id=838012918]
 script = ExtResource("1_5yfph")
+next_level = ExtResource("2_5yfph")
 
 [node name="Timer" type="Timer" parent="." unique_id=1963428405]
 wait_time = 2.0
 autostart = true
 
 [node name="WarmTint" type="CanvasModulate" parent="." unique_id=1702223393]
-color = Color(1, 0.985, 0.955, 1)
+color = Color(1, 0.99, 0.955, 1)
 
 [node name="Background" parent="." unique_id=2017541423 instance=ExtResource("2_w6yvm")]
 
 [node name="Player" parent="." unique_id=1576100322 instance=ExtResource("3_jcvcn")]
 z_index = 2
-position = Vector2(-429, -64)
+position = Vector2(-1038, 366)
 
 [node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="Player" unique_id=138672140]
 position = Vector2(401, 570)
@@ -303,23 +181,6 @@ stream = ExtResource("4_0ttnk")
 stream = ExtResource("5_v3vm6")
 volume_db = -12.806
 
-[node name="ForegroundDecor" type="Node2D" parent="." unique_id=2130326264]
-z_index = 5
-position = Vector2(0, -64)
-
-[node name="FgBushL" type="AnimatedSprite2D" parent="ForegroundDecor" unique_id=1385483503]
-modulate = Color(0.85, 0.94, 0.88, 1)
-position = Vector2(-1040, 384.5)
-scale = Vector2(1.15, 1.15)
-sprite_frames = SubResource("SF_b1")
-autoplay = "default"
-
-[node name="FgRockR" type="Sprite2D" parent="ForegroundDecor" unique_id=2085470738]
-modulate = Color(0.88, 0.92, 0.9, 1)
-position = Vector2(990, 311.6)
-scale = Vector2(1.15, 1.15)
-texture = ExtResource("7_3slvs")
-
 [node name="Boundary" type="Node" parent="." unique_id=436696172]
 
 [node name="Camera2D" type="Camera2D" parent="Boundary" unique_id=1219216739]
@@ -327,7 +188,7 @@ zoom = Vector2(0.5, 0.5)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="Boundary" unique_id=1715259007]
 position = Vector2(0, -64)
-tile_map_data = PackedByteArray("AADu/wYAAgAGAAMAAADu/wcAAgAGAAQAAADu/wgAAgAGAAQAAADu/wkAAgAFAAQAAADu/woAAgAFAAQAAADv/wYAAgAGAAMAAADv/wcAAgAGAAQAAADv/wgAAgAGAAQAAADv/wkAAgAGAAQAAADv/woAAgAGAAQAAADw/wYAAgAGAAMAAADw/wcAAgAGAAQAAADw/wgAAgAGAAQAAADw/wkAAgAGAAQAAADw/woAAgAGAAQAAADx/wYAAgAGAAMAAADx/wcAAgAGAAQAAADx/wgAAgAGAAQAAADx/wkAAgAGAAQAAADx/woAAgAGAAQAAADy/wYAAgAHAAMAAADy/wcAAgAHAAQAAADy/wgAAgAGAAQAAADy/wkAAgAGAAQAAADy/woAAgAGAAQAAADz/wcAAgAGAAMAAADz/wgAAgAGAAQAAADz/wkAAgAGAAQAAADz/woAAgAGAAQAAAD0/wcAAgAGAAMAAAD0/wgAAgAGAAQAAAD0/wkAAgAGAAQAAAD0/woAAgAGAAQAAAD1/wcAAgAHAAMAAAD1/wgAAgAHAAQAAAD1/wkAAgAGAAQAAAD1/woAAgAGAAQAAAD2/wgAAgAGAAMAAAD2/wkAAgAGAAQAAAD2/woAAgAGAAQAAAD3/wgAAgAGAAMAAAD3/wkAAgAGAAQAAAD3/woAAgAGAAQAAAD4/wgAAgAGAAMAAAD4/wkAAgAGAAQAAAD4/woAAgAGAAQAAAD5/wgAAgAGAAMAAAD5/wkAAgAGAAQAAAD5/woAAgAGAAQAAAD6/wcAAgAAAAMAAAD6/wgAAgAGAAMAAAD6/wkAAgAGAAQAAAD6/woAAgAGAAQAAAD7/wcAAgABAAMAAAD7/wgAAgAGAAMAAAD7/wkAAgAGAAQAAAD7/woAAgAGAAQAAAD8/wcAAgABAAMAAAD8/wgAAgAGAAMAAAD8/wkAAgAGAAQAAAD8/woAAgAGAAQAAAD9/wcAAgABAAMAAAD9/wgAAgAGAAMAAAD9/wkAAgAGAAQAAAD9/woAAgAGAAQAAAD+/wcAAgACAAMAAAD+/wgAAgACAAMAAAD+/wkAAgAGAAQAAAD+/woAAgAGAAQAAAD//woAAgAGAAQAAAAAAAkAAAAGAAMAAAAAAAoAAgAGAAQAAAABAAkAAAAGAAMAAAABAAoAAgAGAAQAAAACAAkAAAAGAAMAAAACAAoAAgAGAAQAAAADAAkAAAAGAAMAAAADAAoAAgAGAAQAAAAEAAkAAgAGAAQAAAAEAAoAAgAGAAQAAAAFAAkAAgAGAAQAAAAFAAoAAgAGAAQAAAAGAAgAAgAGAAMAAAAGAAkAAgAGAAQAAAAGAAoAAgAGAAQAAAAHAAgAAgAGAAMAAAAHAAkAAgAGAAQAAAAHAAoAAgAGAAQAAAAIAAgAAgAGAAMAAAAIAAkAAgAGAAQAAAAIAAoAAgAGAAQAAAAJAAgAAgAGAAMAAAAJAAkAAgAGAAQAAAAJAAoAAgAGAAQAAAAKAAkAAgAGAAQAAAAKAAoAAgAGAAQAAAALAAkAAgAGAAQAAAALAAoAAgAGAAQAAAAMAAkAAgAGAAQAAAAMAAoAAgAGAAQAAAANAAkAAgAGAAQAAAANAAoAAgAGAAQAAAAOAAkAAgAGAAQAAAAOAAoAAgAGAAQAAAAPAAUAAgAFAAMAAAAPAAYAAgAFAAQAAAAPAAcAAgAGAAQAAAAPAAgAAgAGAAQAAAAPAAkAAgAGAAQAAAAPAAoAAgAGAAQAAAAQAAUAAgAGAAMAAAAQAAYAAgAGAAQAAAAQAAcAAgAGAAQAAAAQAAgAAgAGAAQAAAAQAAkAAgAGAAQAAAAQAAoAAgAGAAQAAAARAAUAAgAGAAMAAAARAAYAAgAGAAQAAAARAAcAAgAGAAQAAAARAAgAAgAGAAQAAAARAAkAAgAHAAQAAAARAAoAAgAHAAQAAAAFAAgAAgABAAMAAAAEAAgAAgAAAAMAAAD//wkAAAAGAAMAAAAKAAgAAgABAAMAAAALAAgAAgABAAMAAAAMAAgAAgABAAMAAAANAAgAAgABAAMAAAAOAAgAAgABAAMAAADv/wsAAgAGAAQAAADw/wsAAgAGAAQAAADx/wsAAgAGAAQAAADy/wsAAgAGAAQAAADz/wsAAgAGAAQAAAD0/wsAAgAGAAQAAAD1/wsAAgAGAAQAAAD2/wsAAgAGAAQAAAD3/wsAAgAGAAQAAAD4/wsAAgAGAAQAAAD5/wsAAgAGAAQAAAD6/wsAAgAGAAQAAAD7/wsAAgAGAAQAAAD8/wsAAgAGAAQAAAD9/wsAAgAGAAQAAAD+/wsAAgAGAAQAAAD//wsAAgAGAAQAAAAAAAsAAgAGAAQAAAABAAsAAgAGAAQAAAACAAsAAgAGAAQAAAADAAsAAgAGAAQAAAAEAAsAAgAGAAQAAAAFAAsAAgAGAAQAAAAGAAsAAgAGAAQAAAAHAAsAAgAGAAQAAAAIAAsAAgAGAAQAAAAJAAsAAgAGAAQAAAAKAAsAAgAGAAQAAAALAAsAAgAGAAQAAAAMAAsAAgAGAAQAAAANAAsAAgAGAAQAAAAOAAsAAgAGAAQAAAAPAAsAAgAGAAQAAAAQAAsAAgAGAAQAAADu/wsAAgAFAAQAAAARAAsAAgAHAAQAAAA=")
+tile_map_data = PackedByteArray("AAAHAAMAAwABAAIAAAAIAAMAAwABAAAAAAAJAAMAAwABAAAAAAAKAAMAAwABAAAAAAALAAMAAwABAAAAAAAMAAMAAwABAAAAAAANAAMAAwABAAAAAAAOAAMAAwABAAAAAAAPAAMAAwABAAAAAAAQAAMAAwABAAAAAAARAAMAAwADAAAAAAD3/wQAAwABAAIAAAD4/wQAAwADAAAAAAAHAAQAAwAAAAIAAAAIAAQAAwAAAAAAAAAJAAQAAwAAAAAAAAAKAAQAAwAAAAAAAAALAAQAAwAAAAAAAAAMAAQAAwAAAAAAAAANAAQAAwAAAAAAAAAOAAQAAwAAAAAAAAAPAAQAAwAAAAAAAAAQAAQAAwAAAAAAAAARAAQAAwACAAAAAAD3/wUAAwAAAAIAAAD4/wUAAwACAAAAAAD//wUAAwABAAIAAAAAAAUAAwABAAAAAAABAAUAAwABAAAAAAACAAUAAwABAAAAAAADAAUAAwABAAAAAAAEAAUAAwADAAAAAAAHAAUAAwAAAAIAAAAIAAUAAwAAAAAAAAAJAAUAAwAAAAAAAAAKAAUAAwAAAAAAAAALAAUAAwAAAAAAAAAMAAUAAwAAAAAAAAANAAUAAwAAAAAAAAAOAAUAAwAAAAAAAAAPAAUAAwAAAAAAAAAQAAUAAwAAAAAAAAARAAUAAwACAAAAAAD0/wYAAwABAAIAAAD1/wYAAwABAAAAAAD2/wYAAwABAAAAAAD3/wYAAwAAAAAAAAD4/wYAAwACAAAAAAD//wYAAwAAAAIAAAAAAAYAAwAAAAAAAAABAAYAAwAAAAAAAAACAAYAAwAAAAAAAAADAAYAAwAAAAAAAAAEAAYAAwAAAAAAAAAFAAYAAwABAAAAAAAGAAYAAwABAAAAAAAHAAYAAwAAAAAAAAAIAAYAAwAAAAAAAAAJAAYAAwAAAAAAAAAKAAYAAwAAAAAAAAALAAYAAwAAAAAAAAAMAAYAAwAAAAAAAAANAAYAAwAAAAAAAAAOAAYAAwAAAAAAAAAPAAYAAwAAAAAAAAAQAAYAAwAAAAAAAAARAAYAAwACAAAAAADy/wcAAwABAAIAAADz/wcAAwABAAAAAAD0/wcAAwAAAAAAAAD1/wcAAwAAAAAAAAD2/wcAAwAAAAAAAAD3/wcAAwAAAAAAAAD4/wcAAwACAAAAAAD//wcAAwAAAAIAAAAAAAcAAwAAAAAAAAABAAcAAwAAAAAAAAACAAcAAwAAAAAAAAADAAcAAwAAAAAAAAAEAAcAAwAAAAAAAAAFAAcAAwAAAAAAAAAGAAcAAwAAAAAAAAAHAAcAAwAAAAAAAAAIAAcAAwAAAAAAAAAJAAcAAwAAAAAAAAAKAAcAAwAAAAAAAAALAAcAAwAAAAAAAAAMAAcAAwAAAAAAAAANAAcAAwAAAAAAAAAOAAcAAwAAAAAAAAAPAAcAAwAAAAAAAAAQAAcAAwAAAAAAAAARAAcAAwACAAAAAADu/wgAAwABAAIAAADv/wgAAwABAAAAAADw/wgAAwABAAAAAADx/wgAAwABAAAAAADy/wgAAwAAAAAAAADz/wgAAwAAAAAAAAD0/wgAAwAAAAAAAAD1/wgAAwAAAAAAAAD2/wgAAwAAAAAAAAD3/wgAAwAAAAAAAAD4/wgAAwACAAAAAAD5/wgAAAAAAAAAAAD6/wgAAAABAAAAAAD7/wgAAAAAAAAAAAD8/wgAAAABAAAAAAD9/wgAAAAAAAAAAAD+/wgAAAABAAAAAAD//wgAAwAAAAIAAAAAAAgAAwAAAAAAAAABAAgAAwAAAAAAAAACAAgAAwAAAAAAAAADAAgAAwAAAAAAAAAEAAgAAwAAAAAAAAAFAAgAAwAAAAAAAAAGAAgAAwAAAAAAAAAHAAgAAwAAAAAAAAAIAAgAAwAAAAAAAAAJAAgAAwAAAAAAAAAKAAgAAwAAAAAAAAALAAgAAwAAAAAAAAAMAAgAAwAAAAAAAAANAAgAAwAAAAAAAAAOAAgAAwAAAAAAAAAPAAgAAwAAAAAAAAAQAAgAAwAAAAAAAAARAAgAAwACAAAAAADu/wkAAwAAAAIAAADv/wkAAwAAAAAAAADw/wkAAwAAAAAAAADx/wkAAwAAAAAAAADy/wkAAwAAAAAAAADz/wkAAwAAAAAAAAD0/wkAAwAAAAAAAAD1/wkAAwAAAAAAAAD2/wkAAwAAAAAAAAD3/wkAAwAAAAAAAAD4/wkAAwAAAAAAAAD5/wkAAwABAAAAAAD6/wkAAwABAAAAAAD7/wkAAwABAAAAAAD8/wkAAwABAAAAAAD9/wkAAwABAAAAAAD+/wkAAwABAAAAAAD//wkAAwAAAAAAAAAAAAkAAwAAAAAAAAABAAkAAwAAAAAAAAACAAkAAwAAAAAAAAADAAkAAwAAAAAAAAAEAAkAAwAAAAAAAAAFAAkAAwAAAAAAAAAGAAkAAwAAAAAAAAAHAAkAAwAAAAAAAAAIAAkAAwAAAAAAAAAJAAkAAwAAAAAAAAAKAAkAAwAAAAAAAAALAAkAAwAAAAAAAAAMAAkAAwAAAAAAAAANAAkAAwAAAAAAAAAOAAkAAwAAAAAAAAAPAAkAAwAAAAAAAAAQAAkAAwAAAAAAAAARAAkAAwACAAAAAADu/woAAwAAAAIAAADv/woAAwAAAAAAAADw/woAAwAAAAAAAADx/woAAwAAAAAAAADy/woAAwAAAAAAAADz/woAAwAAAAAAAAD0/woAAwAAAAAAAAD1/woAAwAAAAAAAAD2/woAAwAAAAAAAAD3/woAAwAAAAAAAAD4/woAAwAAAAAAAAD5/woAAwAAAAAAAAD6/woAAwAAAAAAAAD7/woAAwAAAAAAAAD8/woAAwAAAAAAAAD9/woAAwAAAAAAAAD+/woAAwAAAAAAAAD//woAAwAAAAAAAAAAAAoAAwAAAAAAAAABAAoAAwAAAAAAAAACAAoAAwAAAAAAAAADAAoAAwAAAAAAAAAEAAoAAwAAAAAAAAAFAAoAAwAAAAAAAAAGAAoAAwAAAAAAAAAHAAoAAwAAAAAAAAAIAAoAAwAAAAAAAAAJAAoAAwAAAAAAAAAKAAoAAwAAAAAAAAALAAoAAwAAAAAAAAAMAAoAAwAAAAAAAAANAAoAAwAAAAAAAAAOAAoAAwAAAAAAAAAPAAoAAwAAAAAAAAAQAAoAAwAAAAAAAAARAAoAAwACAAAAAADu/wsAAwAAAAIAAADv/wsAAwAAAAAAAADw/wsAAwAAAAAAAADx/wsAAwAAAAAAAADy/wsAAwAAAAAAAADz/wsAAwAAAAAAAAD0/wsAAwAAAAAAAAD1/wsAAwAAAAAAAAD2/wsAAwAAAAAAAAD3/wsAAwAAAAAAAAD4/wsAAwAAAAAAAAD5/wsAAwAAAAAAAAD6/wsAAwAAAAAAAAD7/wsAAwAAAAAAAAD8/wsAAwAAAAAAAAD9/wsAAwAAAAAAAAD+/wsAAwAAAAAAAAD//wsAAwAAAAAAAAAAAAsAAwAAAAAAAAABAAsAAwAAAAAAAAACAAsAAwAAAAAAAAADAAsAAwAAAAAAAAAEAAsAAwAAAAAAAAAFAAsAAwAAAAAAAAAGAAsAAwAAAAAAAAAHAAsAAwAAAAAAAAAIAAsAAwAAAAAAAAAJAAsAAwAAAAAAAAAKAAsAAwAAAAAAAAALAAsAAwAAAAAAAAAMAAsAAwAAAAAAAAANAAsAAwAAAAAAAAAOAAsAAwAAAAAAAAAPAAsAAwAAAAAAAAAQAAsAAwAAAAAAAAARAAsAAwACAAAAAAA=")
 tile_set = SubResource("TileSet_hsj5a")
 
 [node name="WorldBounds" type="StaticBody2D" parent="Boundary" unique_id=1356769479]
@@ -358,20 +219,21 @@ stream = SubResource("AudioStreamMP3_xg5g8")
 stream = ExtResource("12_qy541")
 
 [node name="box" parent="Boxes" unique_id=233572928 instance=ExtResource("13_45wy7")]
-position = Vector2(-936, 164)
+position = Vector2(-551, 155)
 
 [node name="box2" parent="Boxes" unique_id=856478154 instance=ExtResource("13_45wy7")]
-position = Vector2(389, 221)
+position = Vector2(369, 245.00003)
+rotation = 0.8756178
 
 [node name="Lava" type="Area2D" parent="." unique_id=154039]
-position = Vector2(-28, 506)
-scale = Vector2(8.959999, 1.56)
+position = Vector2(-254.00002, 437)
+scale = Vector2(10.919998, 1.56)
 collision_layer = 0
 collision_mask = 2
 
 [node name="LavaParticles" type="CPUParticles2D" parent="Lava" unique_id=967661593]
 z_index = 6
-position = Vector2(13.616072, 24.358978)
+position = Vector2(-0.1116074, 22.435902)
 scale = Vector2(0.065, 2.226)
 amount = 15
 texture = SubResource("GT_lava_dot")
@@ -389,6 +251,7 @@ scale_amount_max = 1.45
 color_ramp = SubResource("Gradient_lava_ramp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Lava" unique_id=1432262397]
+scale = Vector2(0.57142854, 1)
 shape = SubResource("RectangleShape2D_8x6gh")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Lava" unique_id=1058046379]
@@ -396,7 +259,7 @@ stream = ExtResource("14_ud3to")
 volume_db = -2.6
 
 [node name="Win box" type="Area2D" parent="." unique_id=828195792]
-position = Vector2(1054, 222)
+position = Vector2(1063, 52)
 collision_layer = 0
 collision_mask = 2
 
@@ -412,6 +275,135 @@ offset_right = -301.0
 offset_bottom = -294.0
 text = "HI LOLZ"
 label_settings = SubResource("LabelSettings_h8aii")
+
+[node name="ForegroundDecor" type="Node2D" parent="."]
+z_index = 5
+
+[node name="FgLeavesL" type="Sprite2D" parent="ForegroundDecor"]
+position = Vector2(-1040, 414.3)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_leaves")
+
+[node name="FgBushMid" type="Sprite2D" parent="ForegroundDecor"]
+position = Vector2(110, 222.3)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_bush2")
+flip_h = true
+
+[node name="FgRockR" type="Sprite2D" parent="ForegroundDecor"]
+position = Vector2(975, 116.6)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_rock1")
+
+[node name="BackgroundDecor" type="Node2D" parent="."]
+z_index = -10
+
+[node name="SignL" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(-1095, 400.1)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("wt_sign_r")
+
+[node name="BushL1" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(-985, 403.0)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("wt_bush1")
+
+[node name="PlantL1" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(-865, 342.5)
+scale = Vector2(0.68, 0.68)
+texture = ExtResource("wt_plant1")
+
+[node name="RockL1" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(-805, 365.7)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("wt_rock3")
+
+[node name="FenceL" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(-710, 269.5)
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("wt_fence2")
+
+[node name="FireL" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(-625, 269.5)
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("wt_fire")
+
+[node name="SignWarn" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(-510, 144.1)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("wt_sign_sk")
+
+[node name="RootMid" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(126, 167.3)
+scale = Vector2(0.64, 0.64)
+texture = ExtResource("wt_root")
+
+[node name="StoneMid" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(15, 207.3)
+scale = Vector2(0.86, 0.86)
+texture = ExtResource("wt_stone2")
+
+[node name="BarrelMid" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(220, 220.2)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_barrel")
+
+[node name="CrystalMid" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(275, 226.7)
+scale = Vector2(0.54, 0.54)
+texture = ExtResource("wt_crystal")
+
+[node name="MushDip" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(370, 291.8)
+scale = Vector2(0.58, 0.58)
+texture = ExtResource("wt_mush")
+
+[node name="RockDip" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(415, 301.8)
+scale = Vector2(0.72, 0.72)
+texture = ExtResource("wt_rock2")
+
+[node name="StatueR" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(575, 6.5)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("wt_statue")
+flip_h = true
+
+[node name="FireR" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(660, 75.6)
+scale = Vector2(0.85, 0.85)
+texture = ExtResource("wt_fire")
+
+[node name="FenceR1" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(745, 76.2)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("wt_fence1")
+
+[node name="FenceR2" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(835, 76.2)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("wt_fence2")
+
+[node name="ChestR" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(905, 101.2)
+scale = Vector2(0.64, 0.64)
+texture = ExtResource("wt_chest_sl")
+
+[node name="PlantR" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(515, 83.9)
+scale = Vector2(0.72, 0.72)
+texture = ExtResource("wt_plant2")
+
+[node name="BushR1" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(790, 81.1)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("wt_bush1")
+flip_h = true
+
+[node name="PortalExit" type="Sprite2D" parent="BackgroundDecor"]
+position = Vector2(1063, 39.7)
+scale = Vector2(0.86, 0.86)
+texture = ExtResource("wt_portal")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="body_entered" from="Lava" to="Player" method="_on_area_2d_body_entered"]

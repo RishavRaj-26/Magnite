@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ddoq05nx83vdp"]
 
 [ext_resource type="Script" uid="uid://vyx5yfjiccce" path="res://Scripts/frozen.gd" id="1_4ecci"]
-[ext_resource type="Texture2D" uid="uid://dnk0qovwhunpn" path="res://asserts/Boxes/box_disabled.png" id="1_qeaag"]
+[ext_resource type="Texture2D" uid="uid://wst6me62phim" path="res://asserts/Boxes/wt_box_disabled.png" id="1_qeaag"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mqhyp"]
 size = Vector2(135.5, 43.999996)

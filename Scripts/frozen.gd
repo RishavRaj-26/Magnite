@@ -1,6 +1,6 @@
 extends RigidBody2D
 
-const BOX_FROZEN := preload("uid://brgr73rkbegga")
+const BOX_FROZEN := preload("uid://bo8rivftba08f")
 
 @onready var sprite_2d: Sprite2D = $Sprite2D
 

@@ -1,16 +1,15 @@
 extends Node2D
 
-## Minimal, diegetic tutorial prompts using real Tiny Swords UI sprites.
 
-const TEX_KEYCAP := preload("res://asserts/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Regular.png")
-const TEX_MOUSE_IDLE := preload("res://asserts/UI/mouse_lmb_idle.png")
-const TEX_MOUSE_PRESS := preload("res://asserts/UI/mouse_lmb_press.png")
-const TEX_RIBBON_YELLOW := preload("res://asserts/UI/ribbon_yellow.png")
-const TEX_RIBBON_BLUE := preload("res://asserts/UI/ribbon_blue.png")
-const TEX_RIBBON_RED := preload("res://asserts/UI/ribbon_red.png")
+const TEX_KEYCAP := preload("res://asserts/UI/wt_keycap.png")
+const TEX_MOUSE_IDLE := preload("res://asserts/UI/wt_mouse_idle.png")
+const TEX_MOUSE_PRESS := preload("res://asserts/UI/wt_mouse_press.png")
+const TEX_RIBBON_YELLOW := preload("res://asserts/UI/wt_plaque_amber.png")
+const TEX_RIBBON_BLUE := preload("res://asserts/UI/wt_plaque_green.png")
+const TEX_RIBBON_RED := preload("res://asserts/UI/wt_plaque_red.png")
 
-const INK_DARK := Color(0.09, 0.11, 0.16, 1.0)
-const INK_LIGHT := Color(0.98, 0.96, 0.90, 1.0)
+const INK_DARK := Color(0.14, 0.10, 0.06, 1.0)
+const INK_LIGHT := Color(0.98, 0.96, 0.88, 1.0)
 
 var _time := 0.0
 var _key_a: Node2D
@@ -123,7 +122,7 @@ func _make_keycap(parent: Node, pos: Vector2, letter: String, scale_val := 0.72)
 	lbl.add_theme_color_override("font_outline_color", INK_DARK)
 	lbl.add_theme_constant_override("outline_size", 6)
 	lbl.size = Vector2(80, 56)
-	lbl.position = Vector2(-40, -32)
+	lbl.position = Vector2(-40, -28)
 	lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	holder.add_child(lbl)
 
@@ -138,19 +137,18 @@ func _make_ribbon(parent: Node, pos: Vector2, tex: Texture2D, text: String, text
 
 	var sp := Sprite2D.new()
 	sp.texture = tex
-	sp.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	holder.add_child(sp)
 
 	var lbl := Label.new()
 	lbl.text = text
 	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	lbl.add_theme_font_size_override("font_size", 26)
+	lbl.add_theme_font_size_override("font_size", 24)
 	lbl.add_theme_color_override("font_color", text_color)
 	lbl.add_theme_color_override("font_outline_color", INK_DARK)
 	lbl.add_theme_constant_override("outline_size", 5)
 	lbl.size = Vector2(tex.get_width(), 50)
-	lbl.position = Vector2(-tex.get_width() * 0.5, -28)
+	lbl.position = Vector2(-tex.get_width() * 0.5, -25)
 	lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	holder.add_child(lbl)
 
@@ -197,20 +195,19 @@ func _build_click_prompt() -> void:
 
 	_mouse_icon = Sprite2D.new()
 	_mouse_icon.texture = TEX_MOUSE_IDLE
-	_mouse_icon.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_mouse_icon.position = Vector2(0, 38)
-	_mouse_icon.scale = Vector2(1.15, 1.15)
+	_mouse_icon.scale = Vector2(0.95, 0.95)
 	_click_prompt.add_child(_mouse_icon)
 
 
 func _build_exit_beacon() -> void:
-	# Subtle warm sunlit pillar on Win box (1054, 222) + real Tiny Swords EXIT ribbon.
+	# Soft emerald forest glow pillar on Win box (1054, 222) + amber plaque EXIT sign.
 	var grad := Gradient.new()
 	grad.offsets = PackedFloat32Array([0.0, 0.55, 1.0])
 	grad.colors = PackedColorArray([
-		Color(1.0, 0.93, 0.55, 0.42),
-		Color(1.0, 0.85, 0.35, 0.16),
-		Color(1.0, 0.80, 0.25, 0.0),
+		Color(0.55, 1.0, 0.52, 0.38),
+		Color(0.35, 0.92, 0.48, 0.14),
+		Color(0.25, 0.85, 0.40, 0.0),
 	])
 	var tex := GradientTexture2D.new()
 	tex.gradient = grad
