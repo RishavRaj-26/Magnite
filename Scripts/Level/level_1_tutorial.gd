@@ -1,6 +1,5 @@
 extends Node2D
 
-
 const TEX_KEYCAP := preload("res://asserts/UI/wt_keycap.png")
 const TEX_MOUSE_IDLE := preload("res://asserts/UI/wt_mouse_idle.png")
 const TEX_MOUSE_PRESS := preload("res://asserts/UI/wt_mouse_press.png")
@@ -38,7 +37,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	_time += delta
 
-	# Live keycap press feedback
+
 	if Input.is_action_pressed("left"):
 		_did_move = true
 		_press_visual(_key_a, true)
@@ -57,11 +56,11 @@ func _process(delta: float) -> void:
 	else:
 		_press_visual(_key_w, false)
 
-	# Fade move keys gently out once player has tried moving & jumping
+	
 	if _did_move and _did_jump and is_instance_valid(_move_cluster):
 		_move_cluster.modulate.a = move_toward(_move_cluster.modulate.a, 0.25, delta * 1.2)
 
-	# Check if any box has been unlocked
+	
 	if not _did_unlock:
 		var boxes := get_parent().get_node_or_null("Boxes")
 		if boxes != null and "pairs" in boxes:
@@ -71,25 +70,25 @@ func _process(delta: float) -> void:
 					_did_unlock = true
 					break
 
-	# Fade out UNLOCK once a box is unlocked
+	
 	if _did_unlock and is_instance_valid(_unlock_prompt):
 		_unlock_prompt.modulate.a = move_toward(_unlock_prompt.modulate.a, 0.0, delta * 2.0)
 
-	# Track click after unlocking
+	
 	if _did_unlock and not _did_click and Input.is_action_just_pressed("activate"):
 		_did_click = true
 
 	if _did_click and is_instance_valid(_click_prompt):
 		_click_prompt.modulate.a = move_toward(_click_prompt.modulate.a, 0.25, delta * 1.2)
 
-	# Crisp 2-frame left-click animation on the mouse icon
+	
 	if is_instance_valid(_mouse_icon):
 		var clicking := fmod(_time, 1.1) > 0.6
 		_mouse_icon.texture = TEX_MOUSE_PRESS if clicking else TEX_MOUSE_IDLE
 		_mouse_icon.position.y = 38.0 + (4.0 if clicking else 0.0)
 		_mouse_icon.scale = Vector2(1.08, 1.08) if clicking else Vector2(1.15, 1.15)
 
-	# Gentle float on EXIT ribbon
+	
 	if is_instance_valid(_exit_sign):
 		_exit_sign.position.y = 148.0 + sin(_time * 2.2) * 5.0
 
@@ -182,7 +181,7 @@ func _build_lava_tag() -> void:
 	lava_node.z_index = 12
 	add_child(lava_node)
 
-	_make_ribbon(lava_node, Vector2.ZERO, TEX_RIBBON_RED, "LAVA", INK_LIGHT, 0.78)
+	_make_ribbon(lava_node, Vector2.ZERO, TEX_RIBBON_RED, "Spikes", INK_LIGHT, 0.78)
 
 
 func _build_click_prompt() -> void:
@@ -201,7 +200,6 @@ func _build_click_prompt() -> void:
 
 
 func _build_exit_beacon() -> void:
-	# Soft emerald forest glow pillar on Win box (1054, 222) + amber plaque EXIT sign.
 	var grad := Gradient.new()
 	grad.offsets = PackedFloat32Array([0.0, 0.55, 1.0])
 	grad.colors = PackedColorArray([

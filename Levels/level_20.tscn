@@ -1,0 +1,444 @@
+[gd_scene format=4 uid="uid://co2ylvvhtonvg"]
+
+[ext_resource type="Script" uid="uid://bnilj84omgjda" path="res://Scripts/Level/level_ambiance.gd" id="1_amb"]
+[ext_resource type="PackedScene" uid="uid://v7hqlajqy8bc" path="res://Levels/background.tscn" id="2_bg"]
+[ext_resource type="PackedScene" uid="uid://bv85rpsxpgnpy" path="res://Scene/player.tscn" id="3_pl"]
+[ext_resource type="AudioStream" uid="uid://b5mxll1ff1e4m" path="res://asserts/Sound/lava-death.mp3" id="4_ld"]
+[ext_resource type="AudioStream" uid="uid://dxi4s6m2rwh0t" path="res://asserts/Sound/walk.mp3" id="5_wk"]
+[ext_resource type="Script" uid="uid://be1jkty7ykyeo" path="res://Scripts/boxes.gd" id="6_bx"]
+[ext_resource type="AudioStream" uid="uid://df3321f0yp0wo" path="res://asserts/Sound/power_on.mp3" id="7_pon"]
+[ext_resource type="AudioStream" uid="uid://br6chjqf5nncj" path="res://asserts/Sound/power-off.mp3" id="8_poff"]
+[ext_resource type="AudioStream" uid="uid://cwld1ufo7i8q6" path="res://asserts/Sound/unlock.mp3" id="9_un"]
+[ext_resource type="PackedScene" uid="uid://ddoq05nx83vdp" path="res://Scene/frozen.tscn" id="10_frz"]
+[ext_resource type="AudioStream" uid="uid://cggxuw08qdhhr" path="res://asserts/Sound/lava-bubbling.mp3" id="11_lb"]
+[ext_resource type="Script" uid="uid://k0q5icibla4j" path="res://Scripts/Level/root_gate.gd" id="sc_gate"]
+[ext_resource type="Script" uid="uid://vqflvm33nng5" path="res://Scripts/Level/moving_platform.gd" id="sc_mov"]
+[ext_resource type="Script" uid="uid://gqt2bv14e7wr" path="res://Scripts/Level/bounce_mushroom.gd" id="sc_mush"]
+[ext_resource type="Script" uid="uid://ddgslaqb0f8ip" path="res://Scripts/Level/pressure_plate.gd" id="sc_plate"]
+[ext_resource type="Texture2D" uid="uid://dfv2x5ldbwujj" path="res://asserts/Terrain/world_tree_autotile.png" id="wt_auto"]
+[ext_resource type="Texture2D" uid="uid://cys6r7iesbfkn" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Platfromer/World_Tree_Roots_2D_Platformer_Tileset_Platformer - Brick 01.png" id="wt_brick1"]
+[ext_resource type="Texture2D" uid="uid://c8lvt4koevdnj" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 01.png" id="wt_bush1"]
+[ext_resource type="Texture2D" uid="uid://juet2yf02mtn" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Locked Golden Treasure Box.png" id="wt_chest_gl"]
+[ext_resource type="Texture2D" uid="uid://cn71ea6o34mni" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Unlocked Silver Treasure Box.png" id="wt_chest_su"]
+[ext_resource type="Texture2D" uid="uid://dmb55fdnqcvq7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fence 02.png" id="wt_fence2"]
+[ext_resource type="Texture2D" uid="uid://doblmaumc2va2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fireplace.png" id="wt_fire"]
+[ext_resource type="Texture2D" uid="uid://c00jst61s2ro2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Leaves.png" id="wt_leaves"]
+[ext_resource type="Texture2D" uid="uid://bh0ctbjsy0rcm" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Mushroom.png" id="wt_mush"]
+[ext_resource type="Texture2D" uid="uid://q8nso0xdkg61" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Portal.png" id="wt_portal"]
+[ext_resource type="Texture2D" uid="uid://odllp35ti30s" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 01.png" id="wt_rock1"]
+[ext_resource type="Texture2D" uid="uid://pib7qo8unli7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Root.png" id="wt_root"]
+[ext_resource type="Texture2D" uid="uid://cb1vvh4egmg48" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 01.png" id="wt_sign_r"]
+[ext_resource type="Texture2D" uid="uid://bkbhdd7uik1ws" path="res://asserts/Terrain/world_tree_spike.png" id="wt_spike"]
+[ext_resource type="Texture2D" uid="uid://ddscgp78hcei8" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Statue.png" id="wt_statue"]
+[ext_resource type="Texture2D" uid="uid://4jov6vjeb7f0" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Stone 01.png" id="wt_stone1"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_spike"]
+texture = ExtResource("wt_spike")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -14, 32, -14, 32, 32, -32, 32)
+0:0/0/custom_data_0 = true
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -14, 32, -14, 32, 32, -32, 32)
+1:0/0/custom_data_0 = true
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_auto"]
+texture = ExtResource("wt_auto")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 6.283722, -32, 5.7373123, -12.294247, 16.665527, 5.7373123, 12.840652, 24.315277, 6.830139, 32, -32, 32)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 27.047333, -27.593746, 24.315277, 2.458847, 15.572708, 15.026291, 7.376549, 32, -32, 32)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 25.408096, 14.479889, 32, -9.562187, 32, -16.665527, 25.954506, -32, 27.047325)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 6.283722, -32, 1.9124374, -17.758354, 10.655014, 0.8196106, 25.408104, 1.3660202, 14.479889, 16.11911, 3.551674, 27.047325, -32, 27.047325)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 27.047333, -27.593746, 24.315277, 2.458847, 15.572708, 15.026291, 3.551674, 27.593742, -32, 25.954506)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 32, -9.015778, 32, -18.30476, 9.562187, -11.747829, -5.737316, -4.098076, -13.387066)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 32, -11.747829, 32, -16.665527, 13.387062, -24.315277, 2.458847, -32, -24.31528)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 26.500916, -6.8301315, 27.593742, -24.315277, 0.273201, -7.9229507, -5.737316)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 27.593742, -5.1909027, 27.047325, -16.665527, 13.387062, -24.315277, 2.458847, -32, -24.31528)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSet" id="TileSet_hsj5a"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+custom_data_layer_0/name = "is_spike"
+custom_data_layer_0/type = 1
+sources/0 = SubResource("TileSetAtlasSource_spike")
+sources/3 = SubResource("TileSetAtlasSource_auto")
+
+[sub_resource type="RectangleShape2D" id="RS_wall"]
+size = Vector2(64, 1600)
+
+[sub_resource type="RectangleShape2D" id="RS_ceil"]
+size = Vector2(2600, 64)
+
+[sub_resource type="Gradient" id="G_lava_dot"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(1, 0.28, 0.1, 1, 0.95, 0.08, 0.03, 0.9, 0.6, 0.02, 0.02, 0)
+
+[sub_resource type="GradientTexture2D" id="GT_lava_dot"]
+gradient = SubResource("G_lava_dot")
+width = 16
+height = 16
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="G_lava_ramp"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0.3, 0.08, 1, 0.95, 0.05, 0.03, 0.95, 0.5, 0.02, 0.02, 0)
+
+[sub_resource type="RectangleShape2D" id="RS_lava"]
+size = Vector2(64, 16)
+
+[sub_resource type="RectangleShape2D" id="RS_plat"]
+size = Vector2(128, 40)
+
+[sub_resource type="RectangleShape2D" id="RS_gate"]
+size = Vector2(44, 210)
+
+[sub_resource type="RectangleShape2D" id="RS_plate"]
+size = Vector2(96, 26)
+
+[sub_resource type="CircleShape2D" id="CS_mush"]
+radius = 34.0
+
+[sub_resource type="RectangleShape2D" id="RS_win"]
+size = Vector2(144, 152)
+
+[node name="Level20" type="Node2D" unique_id=1081693759]
+script = ExtResource("1_amb")
+
+[node name="Timer" type="Timer" parent="." unique_id=1663807359]
+wait_time = 2.0
+autostart = true
+
+[node name="WarmTint" type="CanvasModulate" parent="." unique_id=1781654243]
+color = Color(1.04, 1.02, 0.9, 1)
+
+[node name="Background" parent="." unique_id=425220099 instance=ExtResource("2_bg")]
+
+[node name="Player" parent="." unique_id=1106538484 instance=ExtResource("3_pl")]
+z_index = 2
+position = Vector2(-1050, 468)
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="Player" unique_id=986664432]
+stream = ExtResource("4_ld")
+
+[node name="AudioStreamPlayer2D3" type="AudioStreamPlayer2D" parent="Player" unique_id=2114033470]
+stream = ExtResource("5_wk")
+volume_db = -12.806
+
+[node name="Boundary" type="Node" parent="." unique_id=167138279]
+
+[node name="Camera2D" type="Camera2D" parent="Boundary" unique_id=430667435]
+zoom = Vector2(0.5, 0.5)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Boundary" unique_id=1254418424]
+position = Vector2(0, -64)
+tile_map_data = PackedByteArray("AAD9/wMAAwABAAMAAAD+/wMAAwABAAEAAAD//wMAAwABAAEAAAAAAAMAAwABAAEAAAABAAMAAwADAAEAAADy/wQAAwABAAMAAADz/wQAAwABAAEAAAD0/wQAAwABAAEAAAD1/wQAAwABAAEAAAD2/wQAAwADAAEAAAAOAAQAAwABAAIAAAAPAAQAAwABAAAAAAAQAAQAAwABAAAAAAARAAQAAwADAAAAAAAOAAUAAwAAAAIAAAAPAAUAAwAAAAAAAAAQAAUAAwAAAAAAAAARAAUAAwACAAAAAAALAAYAAwABAAIAAAAMAAYAAwABAAAAAAANAAYAAwABAAAAAAAOAAYAAwAAAAAAAAAPAAYAAwAAAAAAAAAQAAYAAwAAAAAAAAARAAYAAwACAAAAAAD5/wcAAwABAAIAAAD6/wcAAwABAAAAAAD7/wcAAwABAAAAAAD8/wcAAwABAAAAAAD9/wcAAwABAAAAAAD+/wcAAwABAAAAAAD//wcAAwABAAAAAAAAAAcAAwABAAAAAAABAAcAAwABAAAAAAACAAcAAwABAAAAAAADAAcAAwABAAAAAAAEAAcAAwADAAAAAAALAAcAAwAAAAIAAAAMAAcAAwAAAAAAAAANAAcAAwAAAAAAAAAOAAcAAwAAAAAAAAAPAAcAAwAAAAAAAAAQAAcAAwAAAAAAAAARAAcAAwACAAAAAAD5/wgAAwAAAAIAAAD6/wgAAwAAAAAAAAD7/wgAAwAAAAAAAAD8/wgAAwAAAAAAAAD9/wgAAwAAAAAAAAD+/wgAAwAAAAAAAAD//wgAAwAAAAAAAAAAAAgAAwAAAAAAAAABAAgAAwAAAAAAAAACAAgAAwAAAAAAAAADAAgAAwAAAAAAAAAEAAgAAwACAAAAAAALAAgAAwAAAAIAAAAMAAgAAwAAAAAAAAANAAgAAwAAAAAAAAAOAAgAAwAAAAAAAAAPAAgAAwAAAAAAAAAQAAgAAwAAAAAAAAARAAgAAwACAAAAAADu/wkAAwABAAIAAADv/wkAAwABAAAAAADw/wkAAwABAAAAAADx/wkAAwABAAAAAADy/wkAAwABAAAAAADz/wkAAwADAAAAAAD0/wkAAAAAAAAAAAD1/wkAAAABAAAAAAD2/wkAAAAAAAAAAAD3/wkAAAABAAAAAAD4/wkAAAAAAAAAAAD5/wkAAwAAAAIAAAD6/wkAAwAAAAAAAAD7/wkAAwAAAAAAAAD8/wkAAwAAAAAAAAD9/wkAAwAAAAAAAAD+/wkAAwAAAAAAAAD//wkAAwAAAAAAAAAAAAkAAwAAAAAAAAABAAkAAwAAAAAAAAACAAkAAwAAAAAAAAADAAkAAwAAAAAAAAAEAAkAAwACAAAAAAAFAAkAAAABAAAAAAAGAAkAAAAAAAAAAAAHAAkAAAABAAAAAAAIAAkAAAAAAAAAAAAJAAkAAAABAAAAAAAKAAkAAAAAAAAAAAALAAkAAwAAAAIAAAAMAAkAAwAAAAAAAAANAAkAAwAAAAAAAAAOAAkAAwAAAAAAAAAPAAkAAwAAAAAAAAAQAAkAAwAAAAAAAAARAAkAAwACAAAAAADu/woAAwAAAAIAAADv/woAAwAAAAAAAADw/woAAwAAAAAAAADx/woAAwAAAAAAAADy/woAAwAAAAAAAADz/woAAwAAAAAAAAD0/woAAwABAAAAAAD1/woAAwABAAAAAAD2/woAAwABAAAAAAD3/woAAwABAAAAAAD4/woAAwABAAAAAAD5/woAAwAAAAAAAAD6/woAAwAAAAAAAAD7/woAAwAAAAAAAAD8/woAAwAAAAAAAAD9/woAAwAAAAAAAAD+/woAAwAAAAAAAAD//woAAwAAAAAAAAAAAAoAAwAAAAAAAAABAAoAAwAAAAAAAAACAAoAAwAAAAAAAAADAAoAAwAAAAAAAAAEAAoAAwAAAAAAAAAFAAoAAwABAAAAAAAGAAoAAwABAAAAAAAHAAoAAwABAAAAAAAIAAoAAwABAAAAAAAJAAoAAwABAAAAAAAKAAoAAwABAAAAAAALAAoAAwAAAAAAAAAMAAoAAwAAAAAAAAANAAoAAwAAAAAAAAAOAAoAAwAAAAAAAAAPAAoAAwAAAAAAAAAQAAoAAwAAAAAAAAARAAoAAwACAAAAAADu/wsAAwAAAAIAAADv/wsAAwAAAAAAAADw/wsAAwAAAAAAAADx/wsAAwAAAAAAAADy/wsAAwAAAAAAAADz/wsAAwAAAAAAAAD0/wsAAwAAAAAAAAD1/wsAAwAAAAAAAAD2/wsAAwAAAAAAAAD3/wsAAwAAAAAAAAD4/wsAAwAAAAAAAAD5/wsAAwAAAAAAAAD6/wsAAwAAAAAAAAD7/wsAAwAAAAAAAAD8/wsAAwAAAAAAAAD9/wsAAwAAAAAAAAD+/wsAAwAAAAAAAAD//wsAAwAAAAAAAAAAAAsAAwAAAAAAAAABAAsAAwAAAAAAAAACAAsAAwAAAAAAAAADAAsAAwAAAAAAAAAEAAsAAwAAAAAAAAAFAAsAAwAAAAAAAAAGAAsAAwAAAAAAAAAHAAsAAwAAAAAAAAAIAAsAAwAAAAAAAAAJAAsAAwAAAAAAAAAKAAsAAwAAAAAAAAALAAsAAwAAAAAAAAAMAAsAAwAAAAAAAAANAAsAAwAAAAAAAAAOAAsAAwAAAAAAAAAPAAsAAwAAAAAAAAAQAAsAAwAAAAAAAAARAAsAAwACAAAAAAA=")
+tile_set = SubResource("TileSet_hsj5a")
+
+[node name="WorldBounds" type="StaticBody2D" parent="Boundary" unique_id=1047409949]
+collision_mask = 0
+
+[node name="LeftWall" type="CollisionShape2D" parent="Boundary/WorldBounds" unique_id=1893797672]
+position = Vector2(-1184, 0)
+shape = SubResource("RS_wall")
+
+[node name="RightWall" type="CollisionShape2D" parent="Boundary/WorldBounds" unique_id=1222216221]
+position = Vector2(1184, 0)
+shape = SubResource("RS_wall")
+
+[node name="Ceiling" type="CollisionShape2D" parent="Boundary/WorldBounds" unique_id=1580678697]
+position = Vector2(0, -680)
+shape = SubResource("RS_ceil")
+
+[node name="Boxes" type="Node" parent="." unique_id=137574401]
+script = ExtResource("6_bx")
+sound_on = ExtResource("7_pon")
+sound_off = ExtResource("8_poff")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="Boxes" unique_id=1298140081]
+unique_name_in_owner = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Boxes" unique_id=757934344]
+stream = ExtResource("9_un")
+
+[node name="box" parent="Boxes" unique_id=1230861540 instance=ExtResource("10_frz")]
+position = Vector2(-940, 486)
+
+[node name="box2" parent="Boxes" unique_id=484242758 instance=ExtResource("10_frz")]
+position = Vector2(-360, 358)
+
+[node name="box3" parent="Boxes" unique_id=1370673441 instance=ExtResource("10_frz")]
+position = Vector2(120, 358)
+
+[node name="Lava" type="Area2D" parent="." unique_id=1586582201]
+position = Vector2(480, 560)
+scale = Vector2(6, 1.5)
+collision_layer = 0
+collision_mask = 2
+
+[node name="LavaParticles" type="CPUParticles2D" parent="Lava" unique_id=1677408213]
+visible = false
+position = Vector2(0, -4)
+emitting = false
+amount = 16
+texture = SubResource("GT_lava_dot")
+lifetime = 1.6
+emission_shape = 3
+emission_rect_extents = Vector2(28, 4)
+direction = Vector2(0, -1)
+spread = 22.0
+gravity = Vector2(0, -25)
+initial_velocity_min = 12.0
+initial_velocity_max = 28.0
+color_ramp = SubResource("G_lava_ramp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Lava" unique_id=1849610950]
+shape = SubResource("RS_lava")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Lava" unique_id=390820172]
+stream = ExtResource("11_lb")
+volume_db = -4.0
+
+[node name="ElevL" type="AnimatableBody2D" parent="." unique_id=1202919594]
+z_index = 2
+position = Vector2(-565, 450)
+script = ExtResource("sc_mov")
+move_offset = Vector2(0, -240)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ElevL" unique_id=1794511480]
+shape = SubResource("RS_plat")
+
+[node name="LeftBrick" type="Sprite2D" parent="ElevL" unique_id=601665207]
+modulate = Color(0.88, 1.15, 0.9, 1)
+position = Vector2(-32, 0)
+scale = Vector2(0.5, 0.34)
+texture = ExtResource("wt_brick1")
+
+[node name="RightBrick" type="Sprite2D" parent="ElevL" unique_id=311565410]
+modulate = Color(0.88, 1.15, 0.9, 1)
+position = Vector2(32, 0)
+scale = Vector2(0.5, 0.34)
+texture = ExtResource("wt_brick1")
+
+[node name="FerryR" type="AnimatableBody2D" parent="." unique_id=59632592]
+z_index = 2
+position = Vector2(385, 340)
+script = ExtResource("sc_mov")
+move_offset = Vector2(210, 0)
+cycle_duration = 3.2
+phase_offset = 0.8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FerryR" unique_id=2115853177]
+shape = SubResource("RS_plat")
+
+[node name="LeftBrick" type="Sprite2D" parent="FerryR" unique_id=351309899]
+modulate = Color(0.88, 1.15, 0.9, 1)
+position = Vector2(-32, 0)
+scale = Vector2(0.5, 0.34)
+texture = ExtResource("wt_brick1")
+
+[node name="RightBrick" type="Sprite2D" parent="FerryR" unique_id=531715459]
+modulate = Color(0.88, 1.15, 0.9, 1)
+position = Vector2(32, 0)
+scale = Vector2(0.5, 0.34)
+texture = ExtResource("wt_brick1")
+
+[node name="GateCrown" type="StaticBody2D" parent="." unique_id=2075013819]
+z_index = 2
+position = Vector2(735, 215)
+script = ExtResource("sc_gate")
+required_plates = 2
+open_offset = Vector2(0, -210)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GateCrown" unique_id=542236614]
+shape = SubResource("RS_gate")
+
+[node name="BarTop" type="Sprite2D" parent="GateCrown" unique_id=1543720582]
+modulate = Color(0.55, 1, 0.58, 1)
+position = Vector2(0, -52)
+scale = Vector2(0.52, 1.05)
+texture = ExtResource("wt_fence2")
+
+[node name="BarBot" type="Sprite2D" parent="GateCrown" unique_id=1537479865]
+modulate = Color(0.55, 1, 0.58, 1)
+position = Vector2(0, 52)
+scale = Vector2(0.52, 1.05)
+texture = ExtResource("wt_fence2")
+
+[node name="PlateLeft" type="Area2D" parent="." unique_id=1267199818]
+z_index = 2
+position = Vector2(-760, 182)
+script = ExtResource("sc_plate")
+target_gates = Array[NodePath]([NodePath("../GateCrown")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlateLeft" unique_id=1179662511]
+position = Vector2(0, -4)
+shape = SubResource("RS_plate")
+
+[node name="Sprite2D" type="Sprite2D" parent="PlateLeft" unique_id=1029656064]
+scale = Vector2(0.85, 0.42)
+texture = ExtResource("wt_stone1")
+
+[node name="PlateTop" type="Area2D" parent="." unique_id=1530014239]
+z_index = 2
+position = Vector2(-60, 118)
+script = ExtResource("sc_plate")
+target_gates = Array[NodePath]([NodePath("../GateCrown")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlateTop" unique_id=461595613]
+position = Vector2(0, -4)
+shape = SubResource("RS_plate")
+
+[node name="Sprite2D" type="Sprite2D" parent="PlateTop" unique_id=85403255]
+scale = Vector2(0.85, 0.42)
+texture = ExtResource("wt_stone1")
+
+[node name="MushMid" type="Area2D" parent="." unique_id=1522977186]
+z_index = 3
+position = Vector2(-235, 356)
+script = ExtResource("sc_mush")
+bounce_velocity = 820.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MushMid" unique_id=2104963138]
+shape = SubResource("CS_mush")
+
+[node name="Sprite2D" type="Sprite2D" parent="MushMid" unique_id=1827929104]
+modulate = Color(1.15, 0.95, 1.15, 1)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_mush")
+
+[node name="MushSummit" type="Area2D" parent="." unique_id=480365746]
+z_index = 3
+position = Vector2(830, 292)
+script = ExtResource("sc_mush")
+bounce_velocity = 690.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MushSummit" unique_id=245274391]
+shape = SubResource("CS_mush")
+
+[node name="Sprite2D" type="Sprite2D" parent="MushSummit" unique_id=794526410]
+modulate = Color(1.15, 0.95, 1.15, 1)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_mush")
+
+[node name="Win box" type="Area2D" parent="." unique_id=1959650471]
+position = Vector2(1055, 144)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Win box" unique_id=1152040732]
+shape = SubResource("RS_win")
+
+[node name="ForegroundDecor" type="Node2D" parent="." unique_id=642047186]
+z_index = 5
+
+[node name="FgLeavesL" type="Sprite2D" parent="ForegroundDecor" unique_id=1386453321]
+position = Vector2(-1045, 478.3)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_leaves")
+
+[node name="FgBushC" type="Sprite2D" parent="ForegroundDecor" unique_id=1916215447]
+position = Vector2(-60, 349)
+scale = Vector2(0.64, 0.64)
+texture = ExtResource("wt_bush1")
+
+[node name="FgRockR" type="Sprite2D" parent="ForegroundDecor" unique_id=8840258]
+position = Vector2(985, 181.2)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("wt_rock1")
+flip_h = true
+
+[node name="BackgroundDecor" type="Node2D" parent="." unique_id=295866982]
+z_index = -10
+
+[node name="SignL" type="Sprite2D" parent="BackgroundDecor" unique_id=478956023]
+position = Vector2(-1095, 464.1)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("wt_sign_r")
+
+[node name="FireL" type="Sprite2D" parent="BackgroundDecor" unique_id=977960437]
+position = Vector2(-995, 460.2)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("wt_fire")
+
+[node name="RootCrown" type="Sprite2D" parent="BackgroundDecor" unique_id=1403343921]
+position = Vector2(-60, 274.6)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("wt_root")
+
+[node name="StatueL" type="Sprite2D" parent="BackgroundDecor" unique_id=478954739]
+position = Vector2(-145, 265.2)
+scale = Vector2(0.88, 0.88)
+texture = ExtResource("wt_statue")
+
+[node name="StatueR" type="Sprite2D" parent="BackgroundDecor" unique_id=1277210181]
+position = Vector2(25, 265.2)
+scale = Vector2(0.88, 0.88)
+texture = ExtResource("wt_statue")
+flip_h = true
+
+[node name="FireTop" type="Sprite2D" parent="BackgroundDecor" unique_id=1981629981]
+position = Vector2(-140, 77.5)
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("wt_fire")
+
+[node name="ChestTop" type="Sprite2D" parent="BackgroundDecor" unique_id=1152241837]
+position = Vector2(20, 102.1)
+scale = Vector2(0.62, 0.62)
+texture = ExtResource("wt_chest_gl")
+
+[node name="ChestPerch" type="Sprite2D" parent="BackgroundDecor" unique_id=929871982]
+position = Vector2(-670, 167)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("wt_chest_su")
+
+[node name="FenceEnd" type="Sprite2D" parent="BackgroundDecor" unique_id=1349860171]
+position = Vector2(925, 140.2)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("wt_fence2")
+
+[node name="FireEnd" type="Sprite2D" parent="BackgroundDecor" unique_id=313449525]
+position = Vector2(975, 137.7)
+scale = Vector2(0.88, 0.88)
+texture = ExtResource("wt_fire")
+
+[node name="PortalExit" type="Sprite2D" parent="BackgroundDecor" unique_id=1696997891]
+position = Vector2(1055, 91.8)
+scale = Vector2(0.96, 0.96)
+texture = ExtResource("wt_portal")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Lava" to="Player" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Win box" to="." method="_on_area_2d_body_entered"]

@@ -8,6 +8,6 @@ var _player: AudioStreamPlayer
 func _ready() -> void:
 	_player = AudioStreamPlayer.new()
 	_player.stream = BG_MUSIC
-	_player.volume_db = -12.806
+	_player.volume_db = -15
 	add_child(_player)
 	_player.play()

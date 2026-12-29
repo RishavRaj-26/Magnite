@@ -9,12 +9,10 @@ const FROZEN_SCENE := preload("res://Scene/playerFrozen.tscn")
 
 var count := 0
 var is_frozen := false
-# Each entry holds { "player": CharacterBody2D, "frozen": RigidBody2D }
 var pairs: Array[Dictionary] = []
 
 
 func _ready() -> void:
-	# Start with the initial Player active and detach its Frozen counterpart.
 	remove_child(initial_frozen)
 	pairs.append({ "player": initial_player, "frozen": initial_frozen })
 
@@ -84,7 +82,6 @@ func _toggle_all() -> void:
 
 
 func _exit_tree() -> void:
-	# Free detached nodes so nothing leaks when the scene closes.
 	for pair in pairs:
 		var p: CharacterBody2D = pair["player"]
 		var f: RigidBody2D = pair["frozen"]

@@ -7,7 +7,7 @@ var pairs: Array[Dictionary] = []
 
 
 func _ready() -> void:
-	# Create a hidden Movable counterpart for every Frozen box already under Boxes.
+	
 	for child in get_children():
 		if child is RigidBody2D:
 			var m := MOVABLE_SCENE.instantiate() as CharacterBody2D
@@ -18,7 +18,7 @@ func _ready() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("activate"):
-		_toggle_all.call_deferred()
+		_toggle_all()
 
 
 func spawn_box(spawn_pos: Vector2) -> void:
@@ -29,7 +29,6 @@ func spawn_box(spawn_pos: Vector2) -> void:
 	f.global_position = spawn_pos
 
 	pairs.append({ "frozen": f, "movable": m })
-
 
 func _toggle_all() -> void:
 	for pair in pairs:
@@ -78,5 +77,3 @@ func _exit_tree() -> void:
 			m.queue_free()
 
 
-func _on_box_unlocked() -> void:
-	pass

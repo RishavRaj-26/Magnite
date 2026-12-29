@@ -35,29 +35,6 @@
 [ext_resource type="Texture2D" uid="uid://wajxbmgas30i" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 04.png" id="wt_sign_sk"]
 [ext_resource type="Texture2D" uid="uid://ddscgp78hcei8" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Statue.png" id="wt_statue"]
 [ext_resource type="Texture2D" uid="uid://c5o6pp7rm1g70" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Stone 02.png" id="wt_stone2"]
-[ext_resource type="Texture2D" uid="uid://dfv2x5ldbwujj" path="res://asserts/Terrain/world_tree_autotile.png" id="wt_auto"]
-[ext_resource type="Texture2D" uid="uid://bkbhdd7uik1ws" path="res://asserts/Terrain/world_tree_spike.png" id="wt_spike"]
-[ext_resource type="Texture2D" uid="uid://b64jsjrbud3d3" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Platfromer/World_Tree_Roots_2D_Platformer_Tileset_Platformer - Wooden Barrel.png" id="wt_barrel"]
-[ext_resource type="Texture2D" uid="uid://c8lvt4koevdnj" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 01.png" id="wt_bush1"]
-[ext_resource type="Texture2D" uid="uid://wxo4o640ic72" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 02.png" id="wt_bush2"]
-[ext_resource type="Texture2D" uid="uid://ckpoh78elesjm" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Locked Silver Treasure Box.png" id="wt_chest_sl"]
-[ext_resource type="Texture2D" uid="uid://ckxj1j4mx4igg" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Crystal.png" id="wt_crystal"]
-[ext_resource type="Texture2D" uid="uid://meuwq5g5lb2l" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fence 01.png" id="wt_fence1"]
-[ext_resource type="Texture2D" uid="uid://dmb55fdnqcvq7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fence 02.png" id="wt_fence2"]
-[ext_resource type="Texture2D" uid="uid://doblmaumc2va2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Fireplace.png" id="wt_fire"]
-[ext_resource type="Texture2D" uid="uid://c00jst61s2ro2" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Leaves.png" id="wt_leaves"]
-[ext_resource type="Texture2D" uid="uid://bh0ctbjsy0rcm" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Collectable Object/World_Tree_Roots_2D_Platformer_Tileset_Collectable Object - Mushroom.png" id="wt_mush"]
-[ext_resource type="Texture2D" uid="uid://dvmsb6ne1fn56" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Plant 01.png" id="wt_plant1"]
-[ext_resource type="Texture2D" uid="uid://dvlegxrodr7t5" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Plant 02.png" id="wt_plant2"]
-[ext_resource type="Texture2D" uid="uid://q8nso0xdkg61" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Portal.png" id="wt_portal"]
-[ext_resource type="Texture2D" uid="uid://odllp35ti30s" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 01.png" id="wt_rock1"]
-[ext_resource type="Texture2D" uid="uid://dom4kxfmyv7fq" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 02.png" id="wt_rock2"]
-[ext_resource type="Texture2D" uid="uid://bvvhpr0mvve8b" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Rock 03.png" id="wt_rock3"]
-[ext_resource type="Texture2D" uid="uid://pib7qo8unli7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Root.png" id="wt_root"]
-[ext_resource type="Texture2D" uid="uid://cb1vvh4egmg48" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 01.png" id="wt_sign_r"]
-[ext_resource type="Texture2D" uid="uid://wajxbmgas30i" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 04.png" id="wt_sign_sk"]
-[ext_resource type="Texture2D" uid="uid://ddscgp78hcei8" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Statue.png" id="wt_statue"]
-[ext_resource type="Texture2D" uid="uid://c5o6pp7rm1g70" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Stone 02.png" id="wt_stone2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_spike"]
 texture = ExtResource("wt_spike")
@@ -68,7 +45,6 @@ texture_region_size = Vector2i(64, 64)
 1:0/0 = 0
 1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -14, 32, -14, 32, 32, -32, 32)
 1:0/0/custom_data_0 = true
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_auto"]
 texture = ExtResource("wt_auto")
 texture_region_size = Vector2i(64, 64)
@@ -77,29 +53,29 @@ texture_region_size = Vector2i(64, 64)
 1:0/0 = 0
 1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 2:0/0 = 0
-2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 6.283722, -32, 5.7373123, -12.294247, 16.665527, 5.7373123, 12.840652, 24.315277, 6.830139, 32, -32, 32)
 3:0/0 = 0
-3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 27.047333, -27.593746, 24.315277, 2.458847, 15.572708, 15.026291, 7.376549, 32, -32, 32)
 0:1/0 = 0
 0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 1:1/0 = 0
 1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 2:1/0 = 0
-2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 6.283722, -32, 1.9124374, -17.758354, 10.655014, 0.8196106, 25.408104, 1.3660202, 14.479889, 16.11911, 3.551674, 27.047325, -32, 27.047325)
 3:1/0 = 0
-3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 27.047333, -27.593746, 24.315277, 2.458847, 15.572708, 15.026291, 3.551674, 27.593742, -32, 25.954506)
 0:2/0 = 0
-0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 32, -9.015778, 32, -18.30476, 9.562187, -11.747829, -5.737316, -4.098076, -13.387066)
 1:2/0 = 0
-1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 32, -11.747829, 32, -16.665527, 13.387062, -24.315277, 2.458847, -32, -24.31528)
 2:2/0 = 0
 2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:2/0 = 0
 3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 0:3/0 = 0
-0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 26.500916, -6.8301315, 27.593742, -24.315277, 0.273201, -7.9229507, -5.737316)
 1:3/0 = 0
-1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.644493, -32, 32, -32, 32, 27.593742, -5.1909027, 27.047325, -16.665527, 13.387062, -24.315277, 2.458847, -32, -24.31528)
 2:3/0 = 0
 2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:3/0 = 0
@@ -112,7 +88,6 @@ texture_region_size = Vector2i(64, 64)
 2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:4/0 = 0
 3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
-
 [sub_resource type="TileSet" id="TileSet_hsj5a"]
 tile_size = Vector2i(64, 64)
 physics_layer_0/collision_layer = 1
@@ -232,6 +207,8 @@ collision_layer = 0
 collision_mask = 2
 
 [node name="LavaParticles" type="CPUParticles2D" parent="Lava" unique_id=967661593]
+visible = false
+emitting = false
 z_index = 6
 position = Vector2(-0.1116074, 22.435902)
 scale = Vector2(0.065, 2.226)

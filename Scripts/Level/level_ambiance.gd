@@ -24,7 +24,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	_time += delta
 
-	# Subtle warm breathing glow on the sun halo.
+
 	if is_instance_valid(sun_halo):
 		var pulse := 1.0 + sin(_time * 1.1) * 0.045
 		sun_halo.scale = Vector2(2.6 * pulse, 2.6 * pulse)
