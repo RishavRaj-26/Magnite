@@ -1,7 +1,7 @@
 extends Node2D
 
-const PLAYER_SCENE := preload("res://Scene/player.tscn")
-const FROZEN_SCENE := preload("res://Scene/playerFrozen.tscn")
+const PLAYER_SCENE := preload("res://Scene/movable.tscn")
+const FROZEN_SCENE := preload("res://Scene/frozen.tscn")
 
 @onready var label: Label = $Label
 @onready var initial_player: CharacterBody2D = $Player

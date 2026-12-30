@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bnilj84omgjda" path="res://Scripts/Level/level_ambiance.gd" id="1_amb"]
 [ext_resource type="PackedScene" uid="uid://v7hqlajqy8bc" path="res://Levels/background.tscn" id="2_bg"]
+[ext_resource type="PackedScene" uid="uid://q7erv0nfigef" path="res://Levels/level_select.tscn" id="2_e3vf3"]
 [ext_resource type="PackedScene" uid="uid://bv85rpsxpgnpy" path="res://Scene/player.tscn" id="3_pl"]
 [ext_resource type="AudioStream" uid="uid://b5mxll1ff1e4m" path="res://asserts/Sound/lava-death.mp3" id="4_ld"]
 [ext_resource type="AudioStream" uid="uid://dxi4s6m2rwh0t" path="res://asserts/Sound/walk.mp3" id="5_wk"]
@@ -117,7 +118,7 @@ colors = PackedColorArray(1, 0.3, 0.08, 1, 0.95, 0.05, 0.03, 0.95, 0.5, 0.02, 0.
 size = Vector2(64, 16)
 
 [sub_resource type="RectangleShape2D" id="RS_gate"]
-size = Vector2(44, 210)
+size = Vector2(46, 181.06436)
 
 [sub_resource type="RectangleShape2D" id="RS_plate"]
 size = Vector2(96, 26)
@@ -130,6 +131,7 @@ size = Vector2(144, 152)
 
 [node name="Level18" type="Node2D" unique_id=1886645790]
 script = ExtResource("1_amb")
+next_level = ExtResource("2_e3vf3")
 
 [node name="Timer" type="Timer" parent="." unique_id=564181683]
 wait_time = 2.0
@@ -233,6 +235,8 @@ required_plates = 3
 open_offset = Vector2(0, -210)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="GateTriple" unique_id=748950309]
+position = Vector2(1, 11)
+scale = Vector2(1.0599926, 1.1045797)
 shape = SubResource("RS_gate")
 
 [node name="BarTop" type="Sprite2D" parent="GateTriple" unique_id=1335932198]

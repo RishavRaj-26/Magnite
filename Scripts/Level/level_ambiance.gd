@@ -54,17 +54,41 @@ func _on_timer_timeout() -> void:
 	add_child(cl)
 
 
-func _on_area_2d_body_entered(_body: Node2D) -> void:
+func _on_area_2d_body_entered(body: Node2D) -> void:
 	if _is_transitioning:
 		return
+
+	_is_transitioning = true
+	_absorb_player_into_portal(body)
 
 	if next_level == null:
 		return
 
-	_is_transitioning = true
 	var tween := create_tween()
 	tween.tween_property(_fade_rect, "color:a", 1.0, fade_duration)
 	await tween.finished
 	if not is_inside_tree():
 		return
 	get_tree().change_scene_to_packed.call_deferred(next_level)
+
+
+func _absorb_player_into_portal(body: Node2D) -> void:
+	if not is_instance_valid(body):
+		return
+	body.set_physics_process(false)
+	if body is CharacterBody2D:
+		(body as CharacterBody2D).velocity = Vector2.ZERO
+	var portal := get_node_or_null("BackgroundDecor/PortalExit") as Node2D
+	var win_box := get_node_or_null("Win box") as Node2D
+	var target_pos := portal.global_position if portal != null else (win_box.global_position if win_box != null else body.global_position)
+	var tw := create_tween()
+	tw.set_parallel(true)
+	tw.set_trans(Tween.TRANS_BACK)
+	tw.set_ease(Tween.EASE_IN)
+	tw.tween_property(body, "global_position", target_pos, 0.35)
+	tw.tween_property(body, "scale", Vector2.ZERO, 0.35)
+	tw.tween_property(body, "modulate:a", 0.0, 0.32)
+	tw.chain().tween_callback(func():
+		if is_instance_valid(body):
+			body.visible = false
+	)

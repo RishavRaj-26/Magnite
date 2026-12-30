@@ -13,7 +13,6 @@
 [ext_resource type="PackedScene" uid="uid://ddoq05nx83vdp" path="res://Scene/frozen.tscn" id="13_45wy7"]
 [ext_resource type="AudioStream" uid="uid://cggxuw08qdhhr" path="res://asserts/Sound/lava-bubbling.mp3" id="14_ud3to"]
 [ext_resource type="Texture2D" uid="uid://dfv2x5ldbwujj" path="res://asserts/Terrain/world_tree_autotile.png" id="wt_auto"]
-[ext_resource type="Texture2D" uid="uid://bkbhdd7uik1ws" path="res://asserts/Terrain/world_tree_spike.png" id="wt_spike"]
 [ext_resource type="Texture2D" uid="uid://b64jsjrbud3d3" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Platfromer/World_Tree_Roots_2D_Platformer_Tileset_Platformer - Wooden Barrel.png" id="wt_barrel"]
 [ext_resource type="Texture2D" uid="uid://c8lvt4koevdnj" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 01.png" id="wt_bush1"]
 [ext_resource type="Texture2D" uid="uid://wxo4o640ic72" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Bush 02.png" id="wt_bush2"]
@@ -33,6 +32,7 @@
 [ext_resource type="Texture2D" uid="uid://pib7qo8unli7" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Root.png" id="wt_root"]
 [ext_resource type="Texture2D" uid="uid://cb1vvh4egmg48" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 01.png" id="wt_sign_r"]
 [ext_resource type="Texture2D" uid="uid://wajxbmgas30i" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Signpost 04.png" id="wt_sign_sk"]
+[ext_resource type="Texture2D" uid="uid://bkbhdd7uik1ws" path="res://asserts/Terrain/world_tree_spike.png" id="wt_spike"]
 [ext_resource type="Texture2D" uid="uid://ddscgp78hcei8" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Statue.png" id="wt_statue"]
 [ext_resource type="Texture2D" uid="uid://c5o6pp7rm1g70" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Environment/World_Tree_Roots_2D_Platformer_Tileset_Environment - Stone 02.png" id="wt_stone2"]
 
@@ -45,6 +45,7 @@ texture_region_size = Vector2i(64, 64)
 1:0/0 = 0
 1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -14, 32, -14, 32, 32, -32, 32)
 1:0/0/custom_data_0 = true
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_auto"]
 texture = ExtResource("wt_auto")
 texture_region_size = Vector2i(64, 64)
@@ -88,6 +89,7 @@ texture_region_size = Vector2i(64, 64)
 2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 3:4/0 = 0
 3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
 [sub_resource type="TileSet" id="TileSet_hsj5a"]
 tile_size = Vector2i(64, 64)
 physics_layer_0/collision_layer = 1
@@ -163,7 +165,7 @@ zoom = Vector2(0.5, 0.5)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="Boundary" unique_id=1715259007]
 position = Vector2(0, -64)
-tile_map_data = PackedByteArray("AAAHAAMAAwABAAIAAAAIAAMAAwABAAAAAAAJAAMAAwABAAAAAAAKAAMAAwABAAAAAAALAAMAAwABAAAAAAAMAAMAAwABAAAAAAANAAMAAwABAAAAAAAOAAMAAwABAAAAAAAPAAMAAwABAAAAAAAQAAMAAwABAAAAAAARAAMAAwADAAAAAAD3/wQAAwABAAIAAAD4/wQAAwADAAAAAAAHAAQAAwAAAAIAAAAIAAQAAwAAAAAAAAAJAAQAAwAAAAAAAAAKAAQAAwAAAAAAAAALAAQAAwAAAAAAAAAMAAQAAwAAAAAAAAANAAQAAwAAAAAAAAAOAAQAAwAAAAAAAAAPAAQAAwAAAAAAAAAQAAQAAwAAAAAAAAARAAQAAwACAAAAAAD3/wUAAwAAAAIAAAD4/wUAAwACAAAAAAD//wUAAwABAAIAAAAAAAUAAwABAAAAAAABAAUAAwABAAAAAAACAAUAAwABAAAAAAADAAUAAwABAAAAAAAEAAUAAwADAAAAAAAHAAUAAwAAAAIAAAAIAAUAAwAAAAAAAAAJAAUAAwAAAAAAAAAKAAUAAwAAAAAAAAALAAUAAwAAAAAAAAAMAAUAAwAAAAAAAAANAAUAAwAAAAAAAAAOAAUAAwAAAAAAAAAPAAUAAwAAAAAAAAAQAAUAAwAAAAAAAAARAAUAAwACAAAAAAD0/wYAAwABAAIAAAD1/wYAAwABAAAAAAD2/wYAAwABAAAAAAD3/wYAAwAAAAAAAAD4/wYAAwACAAAAAAD//wYAAwAAAAIAAAAAAAYAAwAAAAAAAAABAAYAAwAAAAAAAAACAAYAAwAAAAAAAAADAAYAAwAAAAAAAAAEAAYAAwAAAAAAAAAFAAYAAwABAAAAAAAGAAYAAwABAAAAAAAHAAYAAwAAAAAAAAAIAAYAAwAAAAAAAAAJAAYAAwAAAAAAAAAKAAYAAwAAAAAAAAALAAYAAwAAAAAAAAAMAAYAAwAAAAAAAAANAAYAAwAAAAAAAAAOAAYAAwAAAAAAAAAPAAYAAwAAAAAAAAAQAAYAAwAAAAAAAAARAAYAAwACAAAAAADy/wcAAwABAAIAAADz/wcAAwABAAAAAAD0/wcAAwAAAAAAAAD1/wcAAwAAAAAAAAD2/wcAAwAAAAAAAAD3/wcAAwAAAAAAAAD4/wcAAwACAAAAAAD//wcAAwAAAAIAAAAAAAcAAwAAAAAAAAABAAcAAwAAAAAAAAACAAcAAwAAAAAAAAADAAcAAwAAAAAAAAAEAAcAAwAAAAAAAAAFAAcAAwAAAAAAAAAGAAcAAwAAAAAAAAAHAAcAAwAAAAAAAAAIAAcAAwAAAAAAAAAJAAcAAwAAAAAAAAAKAAcAAwAAAAAAAAALAAcAAwAAAAAAAAAMAAcAAwAAAAAAAAANAAcAAwAAAAAAAAAOAAcAAwAAAAAAAAAPAAcAAwAAAAAAAAAQAAcAAwAAAAAAAAARAAcAAwACAAAAAADu/wgAAwABAAIAAADv/wgAAwABAAAAAADw/wgAAwABAAAAAADx/wgAAwABAAAAAADy/wgAAwAAAAAAAADz/wgAAwAAAAAAAAD0/wgAAwAAAAAAAAD1/wgAAwAAAAAAAAD2/wgAAwAAAAAAAAD3/wgAAwAAAAAAAAD4/wgAAwACAAAAAAD5/wgAAAAAAAAAAAD6/wgAAAABAAAAAAD7/wgAAAAAAAAAAAD8/wgAAAABAAAAAAD9/wgAAAAAAAAAAAD+/wgAAAABAAAAAAD//wgAAwAAAAIAAAAAAAgAAwAAAAAAAAABAAgAAwAAAAAAAAACAAgAAwAAAAAAAAADAAgAAwAAAAAAAAAEAAgAAwAAAAAAAAAFAAgAAwAAAAAAAAAGAAgAAwAAAAAAAAAHAAgAAwAAAAAAAAAIAAgAAwAAAAAAAAAJAAgAAwAAAAAAAAAKAAgAAwAAAAAAAAALAAgAAwAAAAAAAAAMAAgAAwAAAAAAAAANAAgAAwAAAAAAAAAOAAgAAwAAAAAAAAAPAAgAAwAAAAAAAAAQAAgAAwAAAAAAAAARAAgAAwACAAAAAADu/wkAAwAAAAIAAADv/wkAAwAAAAAAAADw/wkAAwAAAAAAAADx/wkAAwAAAAAAAADy/wkAAwAAAAAAAADz/wkAAwAAAAAAAAD0/wkAAwAAAAAAAAD1/wkAAwAAAAAAAAD2/wkAAwAAAAAAAAD3/wkAAwAAAAAAAAD4/wkAAwAAAAAAAAD5/wkAAwABAAAAAAD6/wkAAwABAAAAAAD7/wkAAwABAAAAAAD8/wkAAwABAAAAAAD9/wkAAwABAAAAAAD+/wkAAwABAAAAAAD//wkAAwAAAAAAAAAAAAkAAwAAAAAAAAABAAkAAwAAAAAAAAACAAkAAwAAAAAAAAADAAkAAwAAAAAAAAAEAAkAAwAAAAAAAAAFAAkAAwAAAAAAAAAGAAkAAwAAAAAAAAAHAAkAAwAAAAAAAAAIAAkAAwAAAAAAAAAJAAkAAwAAAAAAAAAKAAkAAwAAAAAAAAALAAkAAwAAAAAAAAAMAAkAAwAAAAAAAAANAAkAAwAAAAAAAAAOAAkAAwAAAAAAAAAPAAkAAwAAAAAAAAAQAAkAAwAAAAAAAAARAAkAAwACAAAAAADu/woAAwAAAAIAAADv/woAAwAAAAAAAADw/woAAwAAAAAAAADx/woAAwAAAAAAAADy/woAAwAAAAAAAADz/woAAwAAAAAAAAD0/woAAwAAAAAAAAD1/woAAwAAAAAAAAD2/woAAwAAAAAAAAD3/woAAwAAAAAAAAD4/woAAwAAAAAAAAD5/woAAwAAAAAAAAD6/woAAwAAAAAAAAD7/woAAwAAAAAAAAD8/woAAwAAAAAAAAD9/woAAwAAAAAAAAD+/woAAwAAAAAAAAD//woAAwAAAAAAAAAAAAoAAwAAAAAAAAABAAoAAwAAAAAAAAACAAoAAwAAAAAAAAADAAoAAwAAAAAAAAAEAAoAAwAAAAAAAAAFAAoAAwAAAAAAAAAGAAoAAwAAAAAAAAAHAAoAAwAAAAAAAAAIAAoAAwAAAAAAAAAJAAoAAwAAAAAAAAAKAAoAAwAAAAAAAAALAAoAAwAAAAAAAAAMAAoAAwAAAAAAAAANAAoAAwAAAAAAAAAOAAoAAwAAAAAAAAAPAAoAAwAAAAAAAAAQAAoAAwAAAAAAAAARAAoAAwACAAAAAADu/wsAAwAAAAIAAADv/wsAAwAAAAAAAADw/wsAAwAAAAAAAADx/wsAAwAAAAAAAADy/wsAAwAAAAAAAADz/wsAAwAAAAAAAAD0/wsAAwAAAAAAAAD1/wsAAwAAAAAAAAD2/wsAAwAAAAAAAAD3/wsAAwAAAAAAAAD4/wsAAwAAAAAAAAD5/wsAAwAAAAAAAAD6/wsAAwAAAAAAAAD7/wsAAwAAAAAAAAD8/wsAAwAAAAAAAAD9/wsAAwAAAAAAAAD+/wsAAwAAAAAAAAD//wsAAwAAAAAAAAAAAAsAAwAAAAAAAAABAAsAAwAAAAAAAAACAAsAAwAAAAAAAAADAAsAAwAAAAAAAAAEAAsAAwAAAAAAAAAFAAsAAwAAAAAAAAAGAAsAAwAAAAAAAAAHAAsAAwAAAAAAAAAIAAsAAwAAAAAAAAAJAAsAAwAAAAAAAAAKAAsAAwAAAAAAAAALAAsAAwAAAAAAAAAMAAsAAwAAAAAAAAANAAsAAwAAAAAAAAAOAAsAAwAAAAAAAAAPAAsAAwAAAAAAAAAQAAsAAwAAAAAAAAARAAsAAwACAAAAAAA=")
+tile_map_data = PackedByteArray("AAAHAAMAAwABAAIAAAAIAAMAAwABAAAAAAAJAAMAAwABAAAAAAAKAAMAAwABAAAAAAALAAMAAwABAAAAAAAMAAMAAwABAAAAAAANAAMAAwABAAAAAAAOAAMAAwABAAAAAAAPAAMAAwABAAAAAAAQAAMAAwABAAAAAAARAAMAAwADAAAAAAD3/wQAAwABAAIAAAD4/wQAAwADAAAAAAAHAAQAAwAAAAAAAAAIAAQAAwAAAAAAAAAJAAQAAwAAAAAAAAAKAAQAAwAAAAAAAAALAAQAAwAAAAAAAAAMAAQAAwAAAAAAAAANAAQAAwAAAAAAAAAOAAQAAwAAAAAAAAAPAAQAAwAAAAAAAAAQAAQAAwAAAAAAAAARAAQAAwACAAAAAAD3/wUAAwAAAAIAAAD4/wUAAwACAAAAAAD//wUAAwABAAIAAAAAAAUAAwABAAAAAAABAAUAAwABAAAAAAACAAUAAwABAAAAAAADAAUAAwABAAAAAAAEAAUAAwABAAAAAAAHAAUAAwAAAAAAAAAIAAUAAwAAAAAAAAAJAAUAAwAAAAAAAAAKAAUAAwAAAAAAAAALAAUAAwAAAAAAAAAMAAUAAwAAAAAAAAANAAUAAwAAAAAAAAAOAAUAAwAAAAAAAAAPAAUAAwAAAAAAAAAQAAUAAwAAAAAAAAARAAUAAwACAAAAAAD0/wYAAwABAAIAAAD1/wYAAwABAAAAAAD2/wYAAwABAAAAAAD3/wYAAwAAAAAAAAD4/wYAAwACAAAAAAD//wYAAwAAAAIAAAAAAAYAAwAAAAAAAAABAAYAAwAAAAAAAAACAAYAAwAAAAAAAAADAAYAAwAAAAAAAAAEAAYAAwAAAAAAAAAFAAYAAwAAAAAAAAAGAAYAAwAAAAAAAAAHAAYAAwAAAAAAAAAIAAYAAwAAAAAAAAAJAAYAAwAAAAAAAAAKAAYAAwAAAAAAAAALAAYAAwAAAAAAAAAMAAYAAwAAAAAAAAANAAYAAwAAAAAAAAAOAAYAAwAAAAAAAAAPAAYAAwAAAAAAAAAQAAYAAwAAAAAAAAARAAYAAwACAAAAAADy/wcAAwABAAIAAADz/wcAAwABAAAAAAD0/wcAAwAAAAAAAAD1/wcAAwAAAAAAAAD2/wcAAwAAAAAAAAD3/wcAAwAAAAAAAAD4/wcAAwACAAAAAAD//wcAAwAAAAIAAAAAAAcAAwAAAAAAAAABAAcAAwAAAAAAAAACAAcAAwAAAAAAAAADAAcAAwAAAAAAAAAEAAcAAwAAAAAAAAAFAAcAAwAAAAAAAAAGAAcAAwAAAAAAAAAHAAcAAwAAAAAAAAAIAAcAAwAAAAAAAAAJAAcAAwAAAAAAAAAKAAcAAwAAAAAAAAALAAcAAwAAAAAAAAAMAAcAAwAAAAAAAAANAAcAAwAAAAAAAAAOAAcAAwAAAAAAAAAPAAcAAwAAAAAAAAAQAAcAAwAAAAAAAAARAAcAAwACAAAAAADu/wgAAwABAAIAAADv/wgAAwABAAAAAADw/wgAAwABAAAAAADx/wgAAwABAAAAAADy/wgAAwAAAAAAAADz/wgAAwAAAAAAAAD0/wgAAwAAAAAAAAD1/wgAAwAAAAAAAAD2/wgAAwAAAAAAAAD3/wgAAwAAAAAAAAD4/wgAAwACAAAAAAD5/wgAAAAAAAAAAAD6/wgAAAABAAAAAAD7/wgAAAAAAAAAAAD8/wgAAAABAAAAAAD9/wgAAAAAAAAAAAD+/wgAAAABAAAAAAD//wgAAwAAAAIAAAAAAAgAAwAAAAAAAAABAAgAAwAAAAAAAAACAAgAAwAAAAAAAAADAAgAAwAAAAAAAAAEAAgAAwAAAAAAAAAFAAgAAwAAAAAAAAAGAAgAAwAAAAAAAAAHAAgAAwAAAAAAAAAIAAgAAwAAAAAAAAAJAAgAAwAAAAAAAAAKAAgAAwAAAAAAAAALAAgAAwAAAAAAAAAMAAgAAwAAAAAAAAANAAgAAwAAAAAAAAAOAAgAAwAAAAAAAAAPAAgAAwAAAAAAAAAQAAgAAwAAAAAAAAARAAgAAwACAAAAAADu/wkAAwAAAAIAAADv/wkAAwAAAAAAAADw/wkAAwAAAAAAAADx/wkAAwAAAAAAAADy/wkAAwAAAAAAAADz/wkAAwAAAAAAAAD0/wkAAwAAAAAAAAD1/wkAAwAAAAAAAAD2/wkAAwAAAAAAAAD3/wkAAwAAAAAAAAD4/wkAAwAAAAAAAAD5/wkAAwABAAAAAAD6/wkAAwABAAAAAAD7/wkAAwABAAAAAAD8/wkAAwABAAAAAAD9/wkAAwABAAAAAAD+/wkAAwABAAAAAAD//wkAAwAAAAAAAAAAAAkAAwAAAAAAAAABAAkAAwAAAAAAAAACAAkAAwAAAAAAAAADAAkAAwAAAAAAAAAEAAkAAwAAAAAAAAAFAAkAAwAAAAAAAAAGAAkAAwAAAAAAAAAHAAkAAwAAAAAAAAAIAAkAAwAAAAAAAAAJAAkAAwAAAAAAAAAKAAkAAwAAAAAAAAALAAkAAwAAAAAAAAAMAAkAAwAAAAAAAAANAAkAAwAAAAAAAAAOAAkAAwAAAAAAAAAPAAkAAwAAAAAAAAAQAAkAAwAAAAAAAAARAAkAAwACAAAAAADu/woAAwAAAAIAAADv/woAAwAAAAAAAADw/woAAwAAAAAAAADx/woAAwAAAAAAAADy/woAAwAAAAAAAADz/woAAwAAAAAAAAD0/woAAwAAAAAAAAD1/woAAwAAAAAAAAD2/woAAwAAAAAAAAD3/woAAwAAAAAAAAD4/woAAwAAAAAAAAD5/woAAwAAAAAAAAD6/woAAwAAAAAAAAD7/woAAwAAAAAAAAD8/woAAwAAAAAAAAD9/woAAwAAAAAAAAD+/woAAwAAAAAAAAD//woAAwAAAAAAAAAAAAoAAwAAAAAAAAABAAoAAwAAAAAAAAACAAoAAwAAAAAAAAADAAoAAwAAAAAAAAAEAAoAAwAAAAAAAAAFAAoAAwAAAAAAAAAGAAoAAwAAAAAAAAAHAAoAAwAAAAAAAAAIAAoAAwAAAAAAAAAJAAoAAwAAAAAAAAAKAAoAAwAAAAAAAAALAAoAAwAAAAAAAAAMAAoAAwAAAAAAAAANAAoAAwAAAAAAAAAOAAoAAwAAAAAAAAAPAAoAAwAAAAAAAAAQAAoAAwAAAAAAAAARAAoAAwACAAAAAADu/wsAAwAAAAIAAADv/wsAAwAAAAAAAADw/wsAAwAAAAAAAADx/wsAAwAAAAAAAADy/wsAAwAAAAAAAADz/wsAAwAAAAAAAAD0/wsAAwAAAAAAAAD1/wsAAwAAAAAAAAD2/wsAAwAAAAAAAAD3/wsAAwAAAAAAAAD4/wsAAwAAAAAAAAD5/wsAAwAAAAAAAAD6/wsAAwAAAAAAAAD7/wsAAwAAAAAAAAD8/wsAAwAAAAAAAAD9/wsAAwAAAAAAAAD+/wsAAwAAAAAAAAD//wsAAwAAAAAAAAAAAAsAAwAAAAAAAAABAAsAAwAAAAAAAAACAAsAAwAAAAAAAAADAAsAAwAAAAAAAAAEAAsAAwAAAAAAAAAFAAsAAwAAAAAAAAAGAAsAAwAAAAAAAAAHAAsAAwAAAAAAAAAIAAsAAwAAAAAAAAAJAAsAAwAAAAAAAAAKAAsAAwAAAAAAAAALAAsAAwAAAAAAAAAMAAsAAwAAAAAAAAANAAsAAwAAAAAAAAAOAAsAAwAAAAAAAAAPAAsAAwAAAAAAAAAQAAsAAwAAAAAAAAARAAsAAwACAAAAAAAFAAUAAwABAAAAAAAGAAUAAwAAAAAAAAAGAAQAAwABAAIAAAA=")
 tile_set = SubResource("TileSet_hsj5a")
 
 [node name="WorldBounds" type="StaticBody2D" parent="Boundary" unique_id=1356769479]
@@ -196,10 +198,6 @@ stream = ExtResource("12_qy541")
 [node name="box" parent="Boxes" unique_id=233572928 instance=ExtResource("13_45wy7")]
 position = Vector2(-551, 155)
 
-[node name="box2" parent="Boxes" unique_id=856478154 instance=ExtResource("13_45wy7")]
-position = Vector2(369, 245.00003)
-rotation = 0.8756178
-
 [node name="Lava" type="Area2D" parent="." unique_id=154039]
 position = Vector2(-254.00002, 437)
 scale = Vector2(10.919998, 1.56)
@@ -208,10 +206,10 @@ collision_mask = 2
 
 [node name="LavaParticles" type="CPUParticles2D" parent="Lava" unique_id=967661593]
 visible = false
-emitting = false
 z_index = 6
 position = Vector2(-0.1116074, 22.435902)
 scale = Vector2(0.065, 2.226)
+emitting = false
 amount = 15
 texture = SubResource("GT_lava_dot")
 lifetime = 1.6
@@ -253,131 +251,131 @@ offset_bottom = -294.0
 text = "HI LOLZ"
 label_settings = SubResource("LabelSettings_h8aii")
 
-[node name="ForegroundDecor" type="Node2D" parent="."]
+[node name="ForegroundDecor" type="Node2D" parent="." unique_id=638319580]
 z_index = 5
 
-[node name="FgLeavesL" type="Sprite2D" parent="ForegroundDecor"]
+[node name="FgLeavesL" type="Sprite2D" parent="ForegroundDecor" unique_id=1631244065]
 position = Vector2(-1040, 414.3)
 scale = Vector2(0.62, 0.62)
 texture = ExtResource("wt_leaves")
 
-[node name="FgBushMid" type="Sprite2D" parent="ForegroundDecor"]
+[node name="FgBushMid" type="Sprite2D" parent="ForegroundDecor" unique_id=1672276148]
 position = Vector2(110, 222.3)
 scale = Vector2(0.62, 0.62)
 texture = ExtResource("wt_bush2")
 flip_h = true
 
-[node name="FgRockR" type="Sprite2D" parent="ForegroundDecor"]
+[node name="FgRockR" type="Sprite2D" parent="ForegroundDecor" unique_id=837273648]
 position = Vector2(975, 116.6)
 scale = Vector2(0.62, 0.62)
 texture = ExtResource("wt_rock1")
 
-[node name="BackgroundDecor" type="Node2D" parent="."]
+[node name="BackgroundDecor" type="Node2D" parent="." unique_id=2107685503]
 z_index = -10
 
-[node name="SignL" type="Sprite2D" parent="BackgroundDecor"]
+[node name="SignL" type="Sprite2D" parent="BackgroundDecor" unique_id=1419374637]
 position = Vector2(-1095, 400.1)
 scale = Vector2(0.78, 0.78)
 texture = ExtResource("wt_sign_r")
 
-[node name="BushL1" type="Sprite2D" parent="BackgroundDecor"]
-position = Vector2(-985, 403.0)
+[node name="BushL1" type="Sprite2D" parent="BackgroundDecor" unique_id=2045956247]
+position = Vector2(-985, 403)
 scale = Vector2(0.75, 0.75)
 texture = ExtResource("wt_bush1")
 
-[node name="PlantL1" type="Sprite2D" parent="BackgroundDecor"]
+[node name="PlantL1" type="Sprite2D" parent="BackgroundDecor" unique_id=1431962950]
 position = Vector2(-865, 342.5)
 scale = Vector2(0.68, 0.68)
 texture = ExtResource("wt_plant1")
 
-[node name="RockL1" type="Sprite2D" parent="BackgroundDecor"]
+[node name="RockL1" type="Sprite2D" parent="BackgroundDecor" unique_id=526395303]
 position = Vector2(-805, 365.7)
 scale = Vector2(0.78, 0.78)
 texture = ExtResource("wt_rock3")
 
-[node name="FenceL" type="Sprite2D" parent="BackgroundDecor"]
+[node name="FenceL" type="Sprite2D" parent="BackgroundDecor" unique_id=732142212]
 position = Vector2(-710, 269.5)
 scale = Vector2(0.82, 0.82)
 texture = ExtResource("wt_fence2")
 
-[node name="FireL" type="Sprite2D" parent="BackgroundDecor"]
+[node name="FireL" type="Sprite2D" parent="BackgroundDecor" unique_id=1127602588]
 position = Vector2(-625, 269.5)
 scale = Vector2(0.82, 0.82)
 texture = ExtResource("wt_fire")
 
-[node name="SignWarn" type="Sprite2D" parent="BackgroundDecor"]
+[node name="SignWarn" type="Sprite2D" parent="BackgroundDecor" unique_id=824626795]
 position = Vector2(-510, 144.1)
 scale = Vector2(0.78, 0.78)
 texture = ExtResource("wt_sign_sk")
 
-[node name="RootMid" type="Sprite2D" parent="BackgroundDecor"]
+[node name="RootMid" type="Sprite2D" parent="BackgroundDecor" unique_id=1850740128]
 position = Vector2(126, 167.3)
 scale = Vector2(0.64, 0.64)
 texture = ExtResource("wt_root")
 
-[node name="StoneMid" type="Sprite2D" parent="BackgroundDecor"]
+[node name="StoneMid" type="Sprite2D" parent="BackgroundDecor" unique_id=1324146172]
 position = Vector2(15, 207.3)
 scale = Vector2(0.86, 0.86)
 texture = ExtResource("wt_stone2")
 
-[node name="BarrelMid" type="Sprite2D" parent="BackgroundDecor"]
+[node name="BarrelMid" type="Sprite2D" parent="BackgroundDecor" unique_id=91405851]
 position = Vector2(220, 220.2)
 scale = Vector2(0.62, 0.62)
 texture = ExtResource("wt_barrel")
 
-[node name="CrystalMid" type="Sprite2D" parent="BackgroundDecor"]
+[node name="CrystalMid" type="Sprite2D" parent="BackgroundDecor" unique_id=776681649]
 position = Vector2(275, 226.7)
 scale = Vector2(0.54, 0.54)
 texture = ExtResource("wt_crystal")
 
-[node name="MushDip" type="Sprite2D" parent="BackgroundDecor"]
+[node name="MushDip" type="Sprite2D" parent="BackgroundDecor" unique_id=1580475576]
 position = Vector2(370, 291.8)
 scale = Vector2(0.58, 0.58)
 texture = ExtResource("wt_mush")
 
-[node name="RockDip" type="Sprite2D" parent="BackgroundDecor"]
+[node name="RockDip" type="Sprite2D" parent="BackgroundDecor" unique_id=1781726710]
 position = Vector2(415, 301.8)
 scale = Vector2(0.72, 0.72)
 texture = ExtResource("wt_rock2")
 
-[node name="StatueR" type="Sprite2D" parent="BackgroundDecor"]
+[node name="StatueR" type="Sprite2D" parent="BackgroundDecor" unique_id=1425743635]
 position = Vector2(575, 6.5)
 scale = Vector2(0.9, 0.9)
 texture = ExtResource("wt_statue")
 flip_h = true
 
-[node name="FireR" type="Sprite2D" parent="BackgroundDecor"]
+[node name="FireR" type="Sprite2D" parent="BackgroundDecor" unique_id=256081336]
 position = Vector2(660, 75.6)
 scale = Vector2(0.85, 0.85)
 texture = ExtResource("wt_fire")
 
-[node name="FenceR1" type="Sprite2D" parent="BackgroundDecor"]
+[node name="FenceR1" type="Sprite2D" parent="BackgroundDecor" unique_id=1494224431]
 position = Vector2(745, 76.2)
 scale = Vector2(0.84, 0.84)
 texture = ExtResource("wt_fence1")
 
-[node name="FenceR2" type="Sprite2D" parent="BackgroundDecor"]
+[node name="FenceR2" type="Sprite2D" parent="BackgroundDecor" unique_id=191027934]
 position = Vector2(835, 76.2)
 scale = Vector2(0.84, 0.84)
 texture = ExtResource("wt_fence2")
 
-[node name="ChestR" type="Sprite2D" parent="BackgroundDecor"]
+[node name="ChestR" type="Sprite2D" parent="BackgroundDecor" unique_id=152567821]
 position = Vector2(905, 101.2)
 scale = Vector2(0.64, 0.64)
 texture = ExtResource("wt_chest_sl")
 
-[node name="PlantR" type="Sprite2D" parent="BackgroundDecor"]
+[node name="PlantR" type="Sprite2D" parent="BackgroundDecor" unique_id=869981970]
 position = Vector2(515, 83.9)
 scale = Vector2(0.72, 0.72)
 texture = ExtResource("wt_plant2")
 
-[node name="BushR1" type="Sprite2D" parent="BackgroundDecor"]
+[node name="BushR1" type="Sprite2D" parent="BackgroundDecor" unique_id=1250178891]
 position = Vector2(790, 81.1)
 scale = Vector2(0.78, 0.78)
 texture = ExtResource("wt_bush1")
 flip_h = true
 
-[node name="PortalExit" type="Sprite2D" parent="BackgroundDecor"]
+[node name="PortalExit" type="Sprite2D" parent="BackgroundDecor" unique_id=2082462695]
 position = Vector2(1063, 39.7)
 scale = Vector2(0.86, 0.86)
 texture = ExtResource("wt_portal")

@@ -1,0 +1,237 @@
+[gd_scene format=3 uid="uid://q7erv0nfigef"]
+
+[ext_resource type="Script" uid="uid://bw0xlk68ul3ye" path="res://Scripts/Level/level_select.gd" id="1_ls"]
+[ext_resource type="Texture2D" uid="uid://ds6icm87cpcc5" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Background/World_Tree_Roots_2D_Platformer_Tileset_Background - Layer 00.png" id="2_bg0"]
+[ext_resource type="Texture2D" uid="uid://cy7ely7e6begr" path="res://asserts/craftpix-net-712113-free-world-tree-roots-2d-platformer-tileset/PNG/Background/World_Tree_Roots_2D_Platformer_Tileset_Background - Layer 01.png" id="3_bg1"]
+
+[sub_resource type="StyleBoxFlat" id="SB_arrow_norm"]
+bg_color = Color(0.24, 0.17, 0.1, 0.92)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.76, 0.92, 0.36, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[sub_resource type="StyleBoxFlat" id="SB_arrow_hov"]
+bg_color = Color(0.32, 0.24, 0.12, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.98, 0.84, 0.32, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[sub_resource type="StyleBoxFlat" id="SB_arrow_dis"]
+bg_color = Color(0.16, 0.14, 0.12, 0.55)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.4, 0.42, 0.36, 0.65)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[sub_resource type="StyleBoxEmpty" id="SB_empty"]
+
+[sub_resource type="StyleBoxFlat" id="SB_panel"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.11, 0.14, 0.09, 0.42)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.28, 0.2, 0.11, 0.85)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="LevelSelect" type="Control" unique_id=1633216206]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ls")
+
+[node name="BgLayer0" type="TextureRect" parent="." unique_id=1272361005]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg0")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BgLayer1" type="TextureRect" parent="." unique_id=323351964]
+modulate = Color(0.94, 1, 0.92, 0.55)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_bg1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Shade" type="ColorRect" parent="." unique_id=374846016]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.1, 0.06, 0.28)
+
+[node name="Title" type="Label" parent="." unique_id=1639959457]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -360.0
+offset_top = 56.0
+offset_right = 360.0
+offset_bottom = 166.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.98, 0.72, 0.22, 1)
+theme_override_colors/font_shadow_color = Color(0.11, 0.08, 0.04, 0.85)
+theme_override_colors/font_outline_color = Color(0.13, 0.09, 0.05, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 6
+theme_override_constants/outline_size = 18
+theme_override_font_sizes/font_size = 82
+text = "Select Level"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1358042413]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 92.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Row" type="HBoxContainer" parent="Center" unique_id=2036822962]
+layout_mode = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="PrevBtn" type="Button" parent="Center/Row" unique_id=63580046]
+custom_minimum_size = Vector2(78, 78)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.98, 0.96, 0.88, 1)
+theme_override_colors/font_outline_color = Color(0.13, 0.09, 0.05, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 44
+theme_override_styles/normal = SubResource("SB_arrow_norm")
+theme_override_styles/pressed = SubResource("SB_arrow_hov")
+theme_override_styles/hover = SubResource("SB_arrow_hov")
+theme_override_styles/disabled = SubResource("SB_arrow_dis")
+theme_override_styles/focus = SubResource("SB_empty")
+text = "<"
+
+[node name="GridPanel" type="PanelContainer" parent="Center/Row" unique_id=1223365934]
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_panel")
+
+[node name="Grid" type="GridContainer" parent="Center/Row/GridPanel" unique_id=1354790801]
+layout_mode = 2
+theme_override_constants/h_separation = 18
+theme_override_constants/v_separation = 18
+columns = 6
+
+[node name="NextBtn" type="Button" parent="Center/Row" unique_id=2131398163]
+custom_minimum_size = Vector2(78, 78)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.98, 0.96, 0.88, 1)
+theme_override_colors/font_outline_color = Color(0.13, 0.09, 0.05, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 44
+theme_override_styles/normal = SubResource("SB_arrow_norm")
+theme_override_styles/pressed = SubResource("SB_arrow_hov")
+theme_override_styles/hover = SubResource("SB_arrow_hov")
+theme_override_styles/disabled = SubResource("SB_arrow_dis")
+theme_override_styles/focus = SubResource("SB_empty")
+text = ">"
+
+[node name="HintsBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(180, 58)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -212.0
+offset_top = 28.0
+offset_right = -32.0
+offset_bottom = 86.0
+grow_horizontal = 0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.98, 0.94, 0.80, 1)
+theme_override_colors/font_hover_color = Color(1, 0.92, 0.55, 1)
+theme_override_colors/font_outline_color = Color(0.13, 0.09, 0.05, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("SB_arrow_norm")
+theme_override_styles/hover = SubResource("SB_arrow_hov")
+theme_override_styles/pressed = SubResource("SB_arrow_hov")
+theme_override_styles/focus = SubResource("SB_empty")
+text = "HINTS"
+
+[node name="PageLabel" type="Label" parent="." unique_id=1436565470]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -64.0
+offset_right = 100.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.98, 0.95, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.13, 0.09, 0.05, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 28
+text = "1 / 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FadeLayer" type="CanvasLayer" parent="." unique_id=555086448]
+layer = 100
+
+[node name="FadeRect" type="ColorRect" parent="FadeLayer" unique_id=446046349]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)

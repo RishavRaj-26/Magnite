@@ -21,6 +21,14 @@ func _unhandled_input(event: InputEvent) -> void:
 		_toggle_all()
 
 
+func has_active_movable() -> bool:
+	for pair in pairs:
+		var m: CharacterBody2D = pair["movable"]
+		if is_instance_valid(m) and m.is_inside_tree():
+			return true
+	return false
+
+
 func spawn_box(spawn_pos: Vector2) -> void:
 	var f := FROZEN_SCENE.instantiate() as RigidBody2D
 	var m := MOVABLE_SCENE.instantiate() as CharacterBody2D
@@ -75,5 +83,3 @@ func _exit_tree() -> void:
 			f.queue_free()
 		if is_instance_valid(m) and not m.is_inside_tree():
 			m.queue_free()
-
-

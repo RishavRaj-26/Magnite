@@ -10,10 +10,10 @@ config_version=5
 
 [application]
 
-config/name="FirstGame"
-run/main_scene="uid://cjblpbvgx2yqg"
+config/name="Magnite"
+run/main_scene="uid://q7erv0nfigef"
 config/features=PackedStringArray("4.7", "Mobile")
-config/icon="res://icon.svg"
+config/icon="uid://8j7tpr565li5"
 
 [autoload]
 
@@ -21,12 +21,13 @@ MusicManager="*res://Scripts/music_manager.gd"
 
 [display]
 
+window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
 [dotnet]
 
-project/assembly_name="FirstGame"
+project/assembly_name="Magnite"
 
 [input]
 
